@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "mystic_wilds:block/carapace_block",
+    "side": "mystic_wilds:block/carapace_block",
+    "top": "mystic_wilds:block/carapace_block"
+  }
+}

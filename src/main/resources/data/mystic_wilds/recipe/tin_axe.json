@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "X": {
+      "tag": "forge:ingots/tin"
+    }
+  },
+  "pattern": [
+    "XX ",
+    "XS ",
+    " S "
+  ],
+  "result": {
+    "id": "mystic_wilds:tin_axe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

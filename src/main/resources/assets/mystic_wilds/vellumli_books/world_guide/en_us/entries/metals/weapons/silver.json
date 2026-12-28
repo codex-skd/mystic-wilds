@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:silver_knife",
+  "name": "Silver Weapons",
+  "pages": [
+    {
+      "item": "mystic_wilds:silver_ingot",
+      "text": "Silver is a precious metal that is ",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:silver_knife_from_ingots_silver",
+      "recipe2": "mystic_wilds:silver_sword",
+      "title": "Silver Weapons",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:lead_block"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "mystic_wilds:lead_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

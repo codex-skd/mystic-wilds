@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:mud_block_fence",
+    "mystic_wilds:mud_brick_fence",
+    "mystic_wilds:terracotta_brick_fence",
+    "mystic_wilds:pearl_fence",
+    "mystic_wilds:carapace_fence"
+  ]
+}

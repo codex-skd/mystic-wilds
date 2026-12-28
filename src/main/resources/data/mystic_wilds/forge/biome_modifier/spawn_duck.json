@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/duck",
+  "spawners": [
+    {
+      "maxCount": 4,
+      "minCount": 1,
+      "type": "mystic_wilds:duck",
+      "weight": 5
+    }
+  ],
+  "type": "forge:add_spawns"
+}

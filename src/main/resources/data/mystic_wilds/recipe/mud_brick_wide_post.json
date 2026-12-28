@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:mud_brick"
+    }
+  },
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:mud_brick_wide_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

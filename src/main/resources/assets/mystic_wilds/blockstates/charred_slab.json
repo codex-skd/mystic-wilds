@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/charred_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/charred_planks"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/charred_slab_top"
+    }
+  }
+}

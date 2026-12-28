@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "has_rotten_Flesh": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rotten_flesh"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_tannins": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mystic_wilds:tannin_vial"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:leather_from_rotten_flesh_x2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_tannins",
+      "has_rotten_Flesh",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:leather_from_rotten_flesh_x2"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "C": {
+      "tag": "mystic_wilds:carapace"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "C C",
+    "C C"
+  ],
+  "result": {
+    "id": "mystic_wilds:beetle_leggings"
+  },
+  "type": "minecraft:crafting_shaped"
+}

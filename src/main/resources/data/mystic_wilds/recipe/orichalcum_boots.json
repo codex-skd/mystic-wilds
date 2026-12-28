@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "tag": "forge:ingots/orichalcum"
+    }
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "mystic_wilds:orichalcum_boots"
+  },
+  "type": "minecraft:crafting_shaped"
+}

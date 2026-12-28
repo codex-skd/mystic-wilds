@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "minecraft:magma_cream",
+  "name": "Hell Sprout",
+  "pages": [
+    {
+      "entity": "mystic_wilds:hell_sprout",
+      "name": "Sprout",
+      "offset": 0.0,
+      "scale": 1.0,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: cooked aubergine.$(br)Taming: not tameable.$(br2)These hot little vegetables learned to survive in hell!",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:hell_sprout",
+      "name": "Sprout",
+      "offset": 0,
+      "scale": 1,
+      "text": "They enjoy hell-gardening and plant nether wart crops on soul sand.",
+      "type": "entity"
+    }
+  ]
+}

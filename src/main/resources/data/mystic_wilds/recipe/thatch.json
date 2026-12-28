@@ -1,0 +1,19 @@
+{
+  "key": {
+    "X": {
+      "item": "minecraft:hay_block"
+    },
+    "Y": {
+      "tag": "forge:crops/wheat"
+    }
+  },
+  "pattern": [
+    "XY",
+    "YX"
+  ],
+  "result": {
+    "count": 32,
+    "id": "mystic_wilds:thatch"
+  },
+  "type": "minecraft:crafting_shaped"
+}

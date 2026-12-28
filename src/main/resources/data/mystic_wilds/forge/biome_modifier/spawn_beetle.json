@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/beetle",
+  "spawners": [
+    {
+      "maxCount": 4,
+      "minCount": 2,
+      "type": "mystic_wilds:beetle",
+      "weight": 5
+    }
+  ],
+  "type": "forge:add_spawns"
+}

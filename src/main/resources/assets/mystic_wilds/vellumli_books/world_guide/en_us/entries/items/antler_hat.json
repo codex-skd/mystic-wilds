@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:antler_hat",
+  "name": "Antler Hat",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:antler_hat",
+      "text": "Antlers can be used to make a very fetching and useful hat!",
+      "type": "crafting"
+    },
+    {
+      "item": "mystic_wilds:antler_hat",
+      "text": "While worn, this hat summons ghostly deer to heal you when you are in peril.",
+      "type": "spotlight"
+    }
+  ]
+}

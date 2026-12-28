@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:mushroom_inside_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:mushroom_inside_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "tag": "mystic_wilds:carapace"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "mystic_wilds:carapace_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/orichalcum"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:orichalcum_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

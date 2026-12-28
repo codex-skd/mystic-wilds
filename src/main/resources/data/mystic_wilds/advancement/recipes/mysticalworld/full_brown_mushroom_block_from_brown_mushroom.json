@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:full_brown_mushroom_block_from_brown_mushroom"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_vanilla_brown_mushroom": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:brown_mushroom_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_vanilla_brown_mushroom",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:full_brown_mushroom_block_from_brown_mushroom"
+    ]
+  }
+}

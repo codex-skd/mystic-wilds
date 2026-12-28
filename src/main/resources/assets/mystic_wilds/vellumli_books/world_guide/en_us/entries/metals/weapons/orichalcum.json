@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:orichalcum_knife",
+  "name": "Orichalcum Weapons",
+  "pages": [
+    {
+      "item": "mystic_wilds:orichalcum_ingot",
+      "text": "Orichalcum is a volatile metal magically contained in solid form. While they make excellent weapons that do not naturally take durability damage, they decay over time.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:orichalcum_knife_from_ingots_orichalcum",
+      "recipe2": "mystic_wilds:orichalcum_sword",
+      "title": "Orichalcum Weapons",
+      "type": "crafting"
+    }
+  ]
+}

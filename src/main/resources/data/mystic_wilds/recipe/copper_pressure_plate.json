@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": {
+      "item": "minecraft:copper_block"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "mystic_wilds:copper_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

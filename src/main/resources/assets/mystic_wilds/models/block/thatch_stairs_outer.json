@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "mystic_wilds:block/thatch",
+    "side": "mystic_wilds:block/thatch",
+    "top": "mystic_wilds:block/thatch"
+  }
+}

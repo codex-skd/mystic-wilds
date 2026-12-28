@@ -1,0 +1,24 @@
+{
+  "category": "mystic_wilds:metals_tools",
+  "icon": "mystic_wilds:orichalcum_axe",
+  "name": "Orichalcum Tools",
+  "pages": [
+    {
+      "item": "mystic_wilds:orichalcum_ingot",
+      "text": "Orichalcum is an uncommon, magical metal that, while generally liquid, can be formed into a solid object that can be used to craft tools.$(br2)In addition to having the same harvest level as iron, these do not naturally take durability damage from use, instead decaying over time.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:orichalcum_axe",
+      "recipe2": "mystic_wilds:orichalcum_hoe",
+      "title": "Orichalcum Tools",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:orichalcum_shovel",
+      "recipe2": "mystic_wilds:orichalcum_pickaxe",
+      "title": "Orichalcum Tools",
+      "type": "crafting"
+    }
+  ]
+}

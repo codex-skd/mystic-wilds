@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "X": {
+      "item": "minecraft:cactus"
+    }
+  },
+  "pattern": [
+    "XXX",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "mystic_wilds:cactus_pickaxe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

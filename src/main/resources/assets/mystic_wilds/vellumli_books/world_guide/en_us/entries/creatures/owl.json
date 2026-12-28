@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "minecraft:feather",
+  "name": "Owl",
+  "pages": [
+    {
+      "entity": "mystic_wilds:owl",
+      "name": "Owl",
+      "offset": 0.3,
+      "scale": 0.7,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: with raw rabbit.$(br)Taming: Not tameable.",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:owl",
+      "name": "Owl",
+      "offset": 0.3,
+      "scale": 0.7,
+      "text": "",
+      "type": "entity"
+    }
+  ]
+}

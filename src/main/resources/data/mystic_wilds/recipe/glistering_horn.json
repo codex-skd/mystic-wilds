@@ -1,0 +1,19 @@
+{
+  "key": {
+    "H": {
+      "item": "mystic_wilds:nautilus_horn"
+    },
+    "X": {
+      "tag": "forge:ingots/silver"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XHX",
+    "XXX"
+  ],
+  "result": {
+    "id": "mystic_wilds:glistering_horn"
+  },
+  "type": "minecraft:crafting_shaped"
+}

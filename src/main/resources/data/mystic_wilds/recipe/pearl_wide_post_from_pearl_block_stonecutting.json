@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:pearl_block"
+  },
+  "result": {
+    "count": 2,
+    "id": "mystic_wilds:pearl_wide_post"
+  },
+  "type": "minecraft:stonecutting"
+}

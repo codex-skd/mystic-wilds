@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:orichalcum_axe",
+    "mystic_wilds:orichalcum_hoe",
+    "mystic_wilds:orichalcum_knife",
+    "mystic_wilds:orichalcum_pickaxe",
+    "mystic_wilds:orichalcum_shovel",
+    "mystic_wilds:orichalcum_sword",
+    "mystic_wilds:orichalcum_helmet",
+    "mystic_wilds:orichalcum_chestplate",
+    "mystic_wilds:orichalcum_leggings",
+    "mystic_wilds:orichalcum_boots"
+  ]
+}

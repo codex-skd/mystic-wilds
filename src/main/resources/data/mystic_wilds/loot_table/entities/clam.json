@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "conditions": [
+            {
+              "condition": "mystic_wilds:is_mature",
+              "inverse": false
+            },
+            {
+              "condition": "mystic_wilds:is_ender",
+              "inverse": false
+            }
+          ],
+          "functions": [
+            {
+              "add": false,
+              "count": 1.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:ender_pearl",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "conditions": [
+            {
+              "condition": "mystic_wilds:is_mature",
+              "inverse": false
+            },
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "mystic_wilds:is_ender",
+                "inverse": false
+              }
+            }
+          ],
+          "functions": [
+            {
+              "add": false,
+              "count": 1.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "mystic_wilds:lustrous_pearl",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "type": "minecraft:entity"
+}

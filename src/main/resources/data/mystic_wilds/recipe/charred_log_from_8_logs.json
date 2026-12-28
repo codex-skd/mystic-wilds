@@ -1,0 +1,24 @@
+{
+  "damage_amount": 8,
+  "damage_item": {
+    "item": "minecraft:flint_and_steel"
+  },
+  "key": {
+    "F": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "pattern": [
+    "LLL",
+    "LFL",
+    "LLL"
+  ],
+  "result": {
+    "count": 8,
+    "id": "mystic_wilds:charred_log"
+  },
+  "type": "mystic_wilds:shaped_damage_recipe"
+}

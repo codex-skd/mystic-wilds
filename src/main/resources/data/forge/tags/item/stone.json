@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:blackened_stone",
+    "#mystic_wilds:soft_stone"
+  ]
+}

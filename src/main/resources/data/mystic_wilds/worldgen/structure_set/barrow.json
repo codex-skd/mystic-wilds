@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 314159223,
+    "separation": 65,
+    "spacing": 150,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "mystic_wilds:barrow",
+      "weight": 1
+    }
+  ]
+}

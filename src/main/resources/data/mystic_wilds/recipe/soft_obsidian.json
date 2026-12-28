@@ -1,0 +1,25 @@
+{
+  "key": {
+    "A": {
+      "tag": "forge:stone"
+    },
+    "B": {
+      "base": {
+        "tag": "forge:obsidian"
+      },
+      "subtracted": {
+        "item": "mystic_wilds:soft_obsidian"
+      },
+      "type": "forge:difference"
+    }
+  },
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:soft_obsidian"
+  },
+  "type": "minecraft:crafting_shaped"
+}

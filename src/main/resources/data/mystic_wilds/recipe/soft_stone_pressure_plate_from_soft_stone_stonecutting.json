@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:soft_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:soft_stone_pressure_plate"
+  },
+  "type": "minecraft:stonecutting"
+}

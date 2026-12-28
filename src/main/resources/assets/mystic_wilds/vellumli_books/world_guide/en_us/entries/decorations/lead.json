@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:lead_stairs",
+  "name": "Lead Decoration",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:ingots_lead_to_storage_block",
+      "text": "While mainly serving a purpose as storage, blocks of lead can also be crafted into various decorative elements.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:lead_stairs",
+      "recipe2": "mystic_wilds:lead_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:lead_wide_post",
+      "recipe2": "mystic_wilds:lead_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:lead_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

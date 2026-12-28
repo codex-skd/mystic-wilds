@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "mystic_wilds:carapace",
+  "name": "Beetle",
+  "pages": [
+    {
+      "entity": "mystic_wilds:beetle",
+      "name": "Beetle",
+      "offset": -0.3,
+      "scale": 1.5,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: with melons.$(br)Taming: with melon seeds.$(br2)Sneak-right-click a tame beetle, it will ride on your shoulder!",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:beetle",
+      "name": "Beetle",
+      "offset": -0.3,
+      "scale": 1.5,
+      "text": "",
+      "type": "entity"
+    }
+  ]
+}

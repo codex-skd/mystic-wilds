@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:tin_helmet",
+  "name": "Tin Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:tin_helmet",
+      "text": "Light but also protective, tin armor also grants $(l:metals/modifiers/extension)Extension$().",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:tin_helmet",
+      "recipe2": "mystic_wilds:tin_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:tin_leggings",
+      "recipe2": "mystic_wilds:tin_boots",
+      "type": "crafting"
+    }
+  ]
+}

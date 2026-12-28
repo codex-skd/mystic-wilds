@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/deer",
+  "spawners": [
+    {
+      "maxCount": 4,
+      "minCount": 2,
+      "type": "mystic_wilds:deer",
+      "weight": 6
+    }
+  ],
+  "type": "forge:add_spawns"
+}

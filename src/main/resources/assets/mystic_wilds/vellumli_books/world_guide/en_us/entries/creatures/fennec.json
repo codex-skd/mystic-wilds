@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "mystic_wilds:pelt",
+  "name": "Fennec",
+  "pages": [
+    {
+      "entity": "mystic_wilds:fennec",
+      "name": "Fennec",
+      "offset": 0.0,
+      "scale": 0.8,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: with uncooked chicken.$(br)Taming: with apples.",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:fennec",
+      "name": "Fennec",
+      "offset": 0,
+      "scale": 0.8,
+      "text": "While vicious chicken & rabbit killers, they become docile when tamed!",
+      "type": "entity"
+    }
+  ]
+}

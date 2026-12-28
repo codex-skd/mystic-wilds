@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:tin_ore",
+    "mystic_wilds:deepslate_tin_ore",
+    "mystic_wilds:lead_ore",
+    "mystic_wilds:deepslate_lead_ore"
+  ]
+}

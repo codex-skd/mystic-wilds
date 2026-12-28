@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_fence",
+    "mystic_wilds:red_mushroom_fence",
+    "mystic_wilds:brown_mushroom_fence",
+    "mystic_wilds:mushroom_stem_fence",
+    "mystic_wilds:mushroom_inside_fence",
+    "mystic_wilds:charred_fence"
+  ]
+}

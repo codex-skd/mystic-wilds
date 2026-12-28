@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:gall_apple"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:tannin_vial"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

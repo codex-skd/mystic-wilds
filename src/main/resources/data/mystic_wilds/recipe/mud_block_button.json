@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:mud_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:mud_block_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

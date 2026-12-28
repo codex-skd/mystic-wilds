@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:world",
+  "icon": "minecraft:skeleton_skull",
+  "name": "Barrows",
+  "pages": [
+    {
+      "text": "Once burial places for the dead, these locations have been ruined over the years. Whether treasure -- or the dead -- remain is uncertain.",
+      "title": "Barrows",
+      "type": "text"
+    },
+    {
+      "images": [
+        "mystic_wilds:textures/barrow.png"
+      ],
+      "text": "Something to explore.",
+      "title": "A Barrow",
+      "type": "image"
+    }
+  ]
+}

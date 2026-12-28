@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:lustrous_pearl",
+    "minecraft:diamond",
+    "#forge:gems/sapphire",
+    "#forge:gems/pearl"
+  ]
+}

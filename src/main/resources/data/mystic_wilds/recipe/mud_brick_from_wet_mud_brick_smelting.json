@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "mystic_wilds:wet_mud_brick"
+  },
+  "result": {
+    "id": "mystic_wilds:mud_brick"
+  },
+  "type": "minecraft:smelting"
+}

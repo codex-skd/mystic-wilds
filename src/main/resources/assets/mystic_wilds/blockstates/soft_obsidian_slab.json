@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/soft_obsidian_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/soft_obsidian"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/soft_obsidian_slab_top"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mystic_wilds:block/granite_quartz_ore"
+  }
+}

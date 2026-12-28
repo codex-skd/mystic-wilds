@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:carapace_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:carapace_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

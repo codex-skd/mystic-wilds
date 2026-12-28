@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_button",
+    "mystic_wilds:mud_block_button",
+    "mystic_wilds:mud_brick_button",
+    "mystic_wilds:terracotta_brick_button",
+    "mystic_wilds:iron_brick_button",
+    "mystic_wilds:soft_stone_button",
+    "mystic_wilds:blackened_stone_button",
+    "mystic_wilds:soft_obsidian_button",
+    "mystic_wilds:sapphire_button",
+    "mystic_wilds:copper_button",
+    "mystic_wilds:lead_button",
+    "mystic_wilds:orichalcum_button",
+    "mystic_wilds:silver_button",
+    "mystic_wilds:tin_button",
+    "mystic_wilds:pearl_button",
+    "mystic_wilds:carapace_button"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_inventory",
+  "textures": {
+    "texture": "mystic_wilds:block/mushroom_inside_block"
+  }
+}

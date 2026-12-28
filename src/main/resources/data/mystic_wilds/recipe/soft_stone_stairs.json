@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:soft_stone"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:soft_stone_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

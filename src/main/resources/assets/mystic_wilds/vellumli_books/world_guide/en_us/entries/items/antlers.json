@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:antlers",
+  "name": "Antlers",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:antlers_to_bonemeal",
+      "text": "Antlers can be converted into bone meal.",
+      "type": "crafting"
+    },
+    {
+      "item": "mystic_wilds:antlers",
+      "text": "Antlers can also be used in the production of Strength potions, when combined with mundane potions.",
+      "type": "spotlight"
+    }
+  ]
+}

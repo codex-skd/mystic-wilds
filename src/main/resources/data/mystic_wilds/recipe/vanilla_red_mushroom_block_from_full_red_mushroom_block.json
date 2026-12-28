@@ -1,0 +1,12 @@
+{
+  "group": "crafting",
+  "ingredients": [
+    {
+      "item": "mystic_wilds:red_mushroom_full"
+    }
+  ],
+  "result": {
+    "id": "minecraft:red_mushroom_block"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:silk_cocoon"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:silk_thread"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

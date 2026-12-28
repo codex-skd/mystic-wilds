@@ -1,0 +1,53 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:wet_mud_brick",
+  "name": "Mud Bricks",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:wet_mud_brick",
+      "text": "Crafted from $(l:decorations/mud_blocks)wet mud blocks$(), these bricks will also slow anyone walking upon them when placed in the world. $(info) All dry variants listed here are available through the stonecutter.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:mud_brick_from_wet_mud_brick_smelting",
+      "text": "Once dried, they can be used to craft stairs and other variants found in this entry.",
+      "title": "Drying Into Blocks",
+      "type": "smelting"
+    },
+    {
+      "recipe": "mystic_wilds:mud_brick",
+      "text": "In addition to forming when wet and cooking, you can also combined $(l:decorations/mud_blocks)dried mud blocks$() directly into bricks.",
+      "title": "Alternate Brick Recipe",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:mud_brick_stairs",
+      "recipe2": "mystic_wilds:mud_brick_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:mud_brick_fence",
+      "recipe2": "mystic_wilds:mud_brick_fence_gate",
+      "title": "Fences & Gates",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:mud_brick_wide_post",
+      "recipe2": "mystic_wilds:mud_brick_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:mud_brick_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

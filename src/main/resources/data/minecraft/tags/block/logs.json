@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:charred_wood",
+    "mystic_wilds:charred_log",
+    "mystic_wilds:stripped_charred_wood",
+    "mystic_wilds:stripped_charred_log"
+  ]
+}

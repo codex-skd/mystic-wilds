@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:cactus_knife",
+    "mystic_wilds:tin_knife",
+    "mystic_wilds:copper_knife",
+    "mystic_wilds:lead_knife",
+    "mystic_wilds:silver_knife",
+    "mystic_wilds:orichalcum_knife",
+    "mystic_wilds:sapphire_knife",
+    "mystic_wilds:stone_knife",
+    "mystic_wilds:wood_knife",
+    "mystic_wilds:iron_knife",
+    "mystic_wilds:gold_knife",
+    "mystic_wilds:diamond_knife",
+    "mystic_wilds:netherite_knife"
+  ]
+}

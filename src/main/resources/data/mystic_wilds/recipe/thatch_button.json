@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:thatch"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:thatch_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

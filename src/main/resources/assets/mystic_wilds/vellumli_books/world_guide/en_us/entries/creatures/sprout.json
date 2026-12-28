@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "mystic_wilds:aubergine",
+  "name": "Sprout",
+  "pages": [
+    {
+      "entity": "mystic_wilds:green_sprout",
+      "name": "Sprout",
+      "offset": 0.0,
+      "scale": 1.0,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: special.$(br)Taming: not tameable.$(br2)The drops depend on the colour of the sprout!",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:green_sprout",
+      "name": "Sprout",
+      "offset": 0,
+      "scale": 1,
+      "text": "These adorable root vegetables like to wander the forests and sometimes dance!",
+      "type": "entity"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:lustrous_pearl",
+  "name": "Pearl",
+  "pages": [
+    {
+      "item": "mystic_wilds:lustrous_pearl",
+      "link_recipe": true,
+      "text": "Pearls can be obtained from clams.",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:pearl_stairs",
+      "recipe2": "mystic_wilds:pearl_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:pearl_wide_post",
+      "recipe2": "mystic_wilds:pearl_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:pearl_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

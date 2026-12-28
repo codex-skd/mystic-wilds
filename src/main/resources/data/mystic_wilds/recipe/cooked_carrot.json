@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "forge:crops/carrot"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_carrot"
+  },
+  "type": "minecraft:smelting"
+}

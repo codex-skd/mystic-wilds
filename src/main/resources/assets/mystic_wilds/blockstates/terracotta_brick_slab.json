@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/terracotta_brick_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/terracotta_brick"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/terracotta_brick_slab_top"
+    }
+  }
+}

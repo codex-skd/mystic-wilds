@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.125,
+  "ingredient": {
+    "tag": "forge:mushroom_blocks"
+  },
+  "result": {
+    "id": "mystic_wilds:mushroom_inside_block"
+  },
+  "type": "minecraft:smelting"
+}

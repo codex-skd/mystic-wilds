@@ -1,0 +1,19 @@
+{
+  "damage_amount": 1,
+  "damage_item": {
+    "item": "mystic_wilds:spindle"
+  },
+  "ingredients": [
+    {
+      "item": "mystic_wilds:silk_cocoon"
+    },
+    {
+      "item": "mystic_wilds:spindle"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "mystic_wilds:silk_thread"
+  },
+  "type": "mystic_wilds:shapeless_damage_recipe"
+}

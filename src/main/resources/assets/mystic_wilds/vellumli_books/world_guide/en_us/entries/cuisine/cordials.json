@@ -1,0 +1,30 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:dandelion_cordial",
+  "name": "Cordials",
+  "pages": [
+    {
+      "recipe": "mystic_wilds:dandelion_cordial",
+      "text": "Provides a boost of energy that wards off sleep and phantoms.",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:apple_cordial",
+      "recipe2": "mystic_wilds:cactus_syrup",
+      "text": "Slowly heals over time.",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:lilac_cordial",
+      "recipe2": "mystic_wilds:peony_cordial",
+      "text": "Slowly heals over time.",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:rose_cordial",
+      "recipe2": "mystic_wilds:vegetable_juice",
+      "text": "Slowly heals over time.",
+      "type": "crafting"
+    }
+  ]
+}

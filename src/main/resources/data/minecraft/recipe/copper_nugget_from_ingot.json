@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "forge:ingots/copper"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:copper_nugget"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:venison",
+    "mystic_wilds:cooked_venison",
+    "mystic_wilds:raw_squid",
+    "mystic_wilds:cooked_squid",
+    "mystic_wilds:fish_and_chips",
+    "minecraft:rotten_flesh",
+    "minecraft:porkchop",
+    "minecraft:beef",
+    "minecraft:chicken",
+    "minecraft:tropical_fish",
+    "minecraft:pufferfish",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "minecraft:rabbit",
+    "minecraft:cooked_rabbit",
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_mutton",
+    "minecraft:mutton",
+    "minecraft:cooked_chicken",
+    "minecraft:cooked_beef",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_salmon",
+    "minecraft:egg"
+  ]
+}

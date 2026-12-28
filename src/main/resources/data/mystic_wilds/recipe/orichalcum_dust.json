@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "tag": "forge:dusts/silver"
+    },
+    {
+      "tag": "forge:dusts/copper"
+    },
+    {
+      "tag": "forge:dusts/gold"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:orichalcum_dust"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

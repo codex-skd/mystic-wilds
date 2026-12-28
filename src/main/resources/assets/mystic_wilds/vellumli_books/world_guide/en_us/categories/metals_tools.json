@@ -1,0 +1,6 @@
+{
+  "description": "Each of the tools crafted from the various ores obtained throughout the world have special effects in addition to their actual function.",
+  "icon": "mystic_wilds:sapphire_pickaxe",
+  "name": "Tools",
+  "parent": "mystic_wilds:metals"
+}

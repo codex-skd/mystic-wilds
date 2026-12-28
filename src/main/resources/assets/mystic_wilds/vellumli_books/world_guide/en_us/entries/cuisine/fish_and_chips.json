@@ -1,0 +1,12 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:fish_and_chips",
+  "name": "Fish & Chips",
+  "pages": [
+    {
+      "recipe": "mystic_wilds:fish_and_chips",
+      "text": "A delicious combination of cooked potato and cooked fish, topped with $(l:cuisine/vinegar)vinegar$()!",
+      "type": "crafting"
+    }
+  ]
+}

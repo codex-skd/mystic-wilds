@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:assorted_seeds",
+  "name": "Assorted & Cooked Seeds",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:assorted_seeds_recipe",
+      "text": "You can combine four of any different type of seeds (or four of the same seeds!) together.",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_seeds",
+      "text": "Once toasted, they provide a quick snack to consume on the go!",
+      "type": "smelting"
+    }
+  ]
+}

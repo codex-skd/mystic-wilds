@@ -1,0 +1,12 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:vinegar",
+  "name": "Vinegar",
+  "pages": [
+    {
+      "recipe": "mystic_wilds:vinegar",
+      "text": "Causes hunger but can be used to top off $(l:cuisine/fish_and_chips)fish and chips$()!",
+      "type": "crafting"
+    }
+  ]
+}

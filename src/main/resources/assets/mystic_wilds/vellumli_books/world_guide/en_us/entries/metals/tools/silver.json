@@ -1,0 +1,24 @@
+{
+  "category": "mystic_wilds:metals_tools",
+  "icon": "mystic_wilds:silver_axe",
+  "name": "Silver Tools",
+  "pages": [
+    {
+      "item": "mystic_wilds:silver_ingot",
+      "text": "Silver is an uncommon, precious metal that can be used to craft a variety of tools.$(br2)In addition to having the same harvest level as gold tools, it also does increased damage towards undead entities.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:silver_axe",
+      "recipe2": "mystic_wilds:silver_hoe",
+      "title": "Silver Tools",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:silver_shovel",
+      "recipe2": "mystic_wilds:silver_pickaxe",
+      "title": "Silver Tools",
+      "type": "crafting"
+    }
+  ]
+}

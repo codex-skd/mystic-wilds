@@ -1,0 +1,12 @@
+{
+  "group": "crafting",
+  "ingredients": [
+    {
+      "item": "minecraft:mushroom_stem"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:stem_mushroom_full"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

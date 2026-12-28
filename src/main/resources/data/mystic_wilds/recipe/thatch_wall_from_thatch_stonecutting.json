@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:thatch"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:thatch_wall"
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:lead_block"
+    }
+  },
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:lead_wide_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

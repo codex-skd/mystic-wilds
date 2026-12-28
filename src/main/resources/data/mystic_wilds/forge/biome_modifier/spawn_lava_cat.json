@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/lava_cat",
+  "spawners": [
+    {
+      "maxCount": 1,
+      "minCount": 1,
+      "type": "mystic_wilds:lava_cat",
+      "weight": 2
+    }
+  ],
+  "type": "forge:add_spawns"
+}

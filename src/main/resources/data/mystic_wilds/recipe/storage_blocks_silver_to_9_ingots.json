@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/silver"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:silver_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

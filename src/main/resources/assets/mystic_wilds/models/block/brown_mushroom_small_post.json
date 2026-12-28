@@ -1,0 +1,6 @@
+{
+  "parent": "mystic_wilds:block/narrow_post",
+  "textures": {
+    "wall": "minecraft:block/brown_mushroom_block"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:copper_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:copper_pressure_plate"
+  },
+  "type": "minecraft:stonecutting"
+}

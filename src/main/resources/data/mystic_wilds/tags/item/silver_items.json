@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:silver_axe",
+    "mystic_wilds:silver_hoe",
+    "mystic_wilds:silver_knife",
+    "mystic_wilds:silver_pickaxe",
+    "mystic_wilds:silver_shovel",
+    "mystic_wilds:silver_sword",
+    "mystic_wilds:silver_helmet",
+    "mystic_wilds:silver_chestplate",
+    "mystic_wilds:silver_leggings",
+    "mystic_wilds:silver_boots"
+  ]
+}

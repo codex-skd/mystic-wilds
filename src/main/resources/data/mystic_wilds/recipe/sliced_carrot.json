@@ -1,0 +1,19 @@
+{
+  "damage_amount": 1,
+  "damage_item": {
+    "tag": "mystic_wilds:knives"
+  },
+  "ingredients": [
+    {
+      "tag": "forge:crops/carrot"
+    },
+    {
+      "tag": "mystic_wilds:knives"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:sliced_carrot"
+  },
+  "type": "mystic_wilds:shapeless_damage_recipe"
+}

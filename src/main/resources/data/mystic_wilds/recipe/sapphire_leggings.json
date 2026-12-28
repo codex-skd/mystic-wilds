@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "tag": "forge:gems/sapphire"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "mystic_wilds:sapphire_leggings"
+  },
+  "type": "minecraft:crafting_shaped"
+}

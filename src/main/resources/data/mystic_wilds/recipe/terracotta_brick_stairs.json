@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:terracotta_brick"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:terracotta_brick_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

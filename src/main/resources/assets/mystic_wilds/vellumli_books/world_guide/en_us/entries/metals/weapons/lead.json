@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:lead_knife",
+  "name": "Lead Weapons",
+  "pages": [
+    {
+      "item": "mystic_wilds:lead_ingot",
+      "text": "Lead ingots can be crafted into a variety of formidable and strong weapons.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:lead_knife_from_ingots_lead",
+      "recipe2": "mystic_wilds:lead_sword",
+      "title": "Lead Weapons",
+      "type": "crafting"
+    }
+  ]
+}

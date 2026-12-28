@@ -1,0 +1,32 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:aubergine",
+  "name": "Aubergine",
+  "pages": [
+    {
+      "item": "mystic_wilds:aubergine_seeds",
+      "link_recipe": true,
+      "text": "Aubergine seeds can be found throughout the world, wherever there is grass that can be broken.",
+      "type": "spotlight"
+    },
+    {
+      "item": "mystic_wilds:aubergine",
+      "link_recipe": true,
+      "text": "When harvested as a mature crop, aubergines are a tasty, delicious snack that can be used in other cuisine!",
+      "title": "Aubergine Crop",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_aubergine",
+      "text": "Once cooked and with the seeds removed, further additions can be made to the aubergine to make it even tastier!",
+      "title": "Cooked Aubergine",
+      "type": "smelting"
+    },
+    {
+      "recipe": "mystic_wilds:stuffed_aubergine",
+      "text": "A great vegetarian delicacy, the aubergine is combined with beets, carrots & potatoes for a truly magnificent meal!",
+      "title": "Stuffed Aubergine",
+      "type": "crafting"
+    }
+  ]
+}

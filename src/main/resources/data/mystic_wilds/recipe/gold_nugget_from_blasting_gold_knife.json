@@ -1,0 +1,11 @@
+{
+  "cookingtime": 100,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "mystic_wilds:gold_knife"
+  },
+  "result": {
+    "id": "minecraft:gold_nugget"
+  },
+  "type": "minecraft:blasting"
+}

@@ -1,0 +1,17 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:netherite_knife",
+  "name": "Netherite Weapons",
+  "pages": [
+    {
+      "item": "minecraft:netherite_ingot",
+      "text": "Netherite knives can be crafted.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:netherite_knife_from_ingots_netherite",
+      "title": "Netherite Weapons",
+      "type": "crafting"
+    }
+  ]
+}

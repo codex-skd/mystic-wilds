@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "mystic_wilds:block/aubergine_0"
+    },
+    "age=1": {
+      "model": "mystic_wilds:block/aubergine_1"
+    },
+    "age=2": {
+      "model": "mystic_wilds:block/aubergine_2"
+    },
+    "age=3": {
+      "model": "mystic_wilds:block/aubergine_3"
+    },
+    "age=4": {
+      "model": "mystic_wilds:block/aubergine_4"
+    },
+    "age=5": {
+      "model": "mystic_wilds:block/aubergine_5"
+    },
+    "age=6": {
+      "model": "mystic_wilds:block/aubergine_6"
+    },
+    "age=7": {
+      "model": "mystic_wilds:block/aubergine_7"
+    }
+  }
+}

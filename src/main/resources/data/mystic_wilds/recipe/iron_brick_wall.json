@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:iron_brick"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:iron_brick_wall"
+  },
+  "type": "minecraft:crafting_shaped"
+}

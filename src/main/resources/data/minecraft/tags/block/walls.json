@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_wall",
+    "mystic_wilds:red_mushroom_wall",
+    "mystic_wilds:brown_mushroom_wall",
+    "mystic_wilds:mushroom_stem_wall",
+    "mystic_wilds:mushroom_inside_wall",
+    "mystic_wilds:mud_block_wall",
+    "mystic_wilds:mud_brick_wall",
+    "mystic_wilds:charred_wall",
+    "mystic_wilds:terracotta_brick_wall",
+    "mystic_wilds:iron_brick_wall",
+    "mystic_wilds:soft_stone_wall",
+    "mystic_wilds:blackened_stone_wall",
+    "mystic_wilds:soft_obsidian_wall",
+    "mystic_wilds:sapphire_wall",
+    "mystic_wilds:lead_wall",
+    "mystic_wilds:orichalcum_wall",
+    "mystic_wilds:silver_wall",
+    "mystic_wilds:tin_wall",
+    "mystic_wilds:pearl_wall",
+    "mystic_wilds:carapace_wall"
+  ]
+}

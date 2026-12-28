@@ -1,0 +1,24 @@
+{
+  "category": "mystic_wilds:metals_tools",
+  "icon": "mystic_wilds:copper_axe",
+  "name": "Copper Tools",
+  "pages": [
+    {
+      "item": "minecraft:copper_ingot",
+      "text": "Copper is a common metal that can be smelted into ingots and then crafted into durable tools.$(br2)These tools have the same harvest level as iron tools.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:copper_axe",
+      "recipe2": "mystic_wilds:copper_hoe",
+      "title": "Copper Tools",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:copper_shovel",
+      "recipe2": "mystic_wilds:copper_pickaxe",
+      "title": "Copper Tools",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "config": {
+    "feature": "mystic_wilds:stonepetal",
+    "tries": 7,
+    "xz_spread": 3,
+    "y_spread": 4
+  },
+  "type": "minecraft:random_patch"
+}

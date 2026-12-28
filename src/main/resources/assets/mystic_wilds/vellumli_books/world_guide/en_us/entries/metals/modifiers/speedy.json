@@ -1,0 +1,11 @@
+{
+  "category": "mystic_wilds:metals_modifiers",
+  "icon": "mystic_wilds:orichalcum_chestplate",
+  "name": "Speedy",
+  "pages": [
+    {
+      "text": "By its nature unstable, armor made from solidified orichalcum will increase the speed at which you move -- both on land and through the water.$(br2)This movement bonus is increased for each piece of orichalcum armor worn.",
+      "type": "text"
+    }
+  ]
+}

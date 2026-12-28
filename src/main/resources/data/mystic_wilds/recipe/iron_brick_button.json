@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:iron_brick"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:iron_brick_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

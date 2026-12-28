@@ -1,0 +1,18 @@
+{
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "tag": "forge:string"
+    }
+  },
+  "pattern": [
+    "PP",
+    "PS"
+  ],
+  "result": {
+    "id": "minecraft:book"
+  },
+  "type": "minecraft:crafting_shaped"
+}

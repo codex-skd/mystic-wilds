@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:blackened_stone",
+  "name": "Blackened Stone",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:blackened_stone",
+      "text": "Blackening any type of stone with coal will produce this dark, decorative material.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:blackened_stone_stairs",
+      "recipe2": "mystic_wilds:blackened_stone_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:blackened_stone_wide_post",
+      "recipe2": "mystic_wilds:blackened_stone_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:blackened_stone_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:pelt"
+    }
+  ],
+  "result": {
+    "id": "minecraft:leather"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

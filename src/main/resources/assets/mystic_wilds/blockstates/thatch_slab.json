@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/thatch_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/thatch"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/thatch_slab_top"
+    }
+  }
+}

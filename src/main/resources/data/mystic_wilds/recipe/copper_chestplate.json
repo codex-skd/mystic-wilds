@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "mystic_wilds:copper_chestplate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

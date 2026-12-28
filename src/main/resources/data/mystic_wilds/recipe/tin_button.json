@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:tin_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:tin_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

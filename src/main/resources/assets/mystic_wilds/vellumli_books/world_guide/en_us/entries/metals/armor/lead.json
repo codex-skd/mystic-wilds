@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:lead_helmet",
+  "name": "Lead Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:lead_helmet",
+      "text": "Heavy but protective, it doesn't encumber your own movement but provides $(l:metals/modifiers/weighty)Weighty$() and prevents others from moving you.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:lead_helmet",
+      "recipe2": "mystic_wilds:lead_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:lead_leggings",
+      "recipe2": "mystic_wilds:lead_boots",
+      "type": "crafting"
+    }
+  ]
+}

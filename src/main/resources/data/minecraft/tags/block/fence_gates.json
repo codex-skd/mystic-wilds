@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_fence_gate",
+    "mystic_wilds:red_mushroom_fence_gate",
+    "mystic_wilds:brown_mushroom_fence_gate",
+    "mystic_wilds:mushroom_stem_fence_gate",
+    "mystic_wilds:mushroom_inside_fence_gate",
+    "mystic_wilds:mud_block_fence_gate",
+    "mystic_wilds:mud_brick_fence_gate",
+    "mystic_wilds:charred_fence_gate",
+    "mystic_wilds:terracotta_brick_fence_gate"
+  ]
+}

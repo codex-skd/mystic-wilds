@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:silver_block"
+    }
+  },
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:silver_wide_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

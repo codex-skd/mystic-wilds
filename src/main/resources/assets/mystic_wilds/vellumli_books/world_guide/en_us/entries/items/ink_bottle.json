@@ -1,0 +1,19 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:ink_bottle",
+  "name": "Ink Bottle",
+  "pages": [
+    {
+      "item": "mystic_wilds:ink_bottle",
+      "link_recipe": true,
+      "text": "These ink bottles can be created by right-clicking a squid with a glass bottle.",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:black_dye",
+      "text": "Ink bottles can be converted into a quantity of black dye, returning the glass bottle in the process.",
+      "type": "crafting"
+    }
+  ]
+}

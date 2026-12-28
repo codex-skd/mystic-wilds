@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "mystic_wilds:copper_items"
+  },
+  "result": {
+    "id": "mystic_wilds:copper_nugget"
+  },
+  "type": "minecraft:smelting"
+}

@@ -1,0 +1,16 @@
+{
+  "group": "crafting",
+  "key": {
+    "X": {
+      "item": "minecraft:brown_mushroom"
+    }
+  },
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "result": {
+    "id": "minecraft:brown_mushroom_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

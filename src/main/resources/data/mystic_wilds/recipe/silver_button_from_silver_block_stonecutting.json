@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:silver_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:silver_button"
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/fennec",
+  "spawners": [
+    {
+      "maxCount": 3,
+      "minCount": 1,
+      "type": "mystic_wilds:fennec",
+      "weight": 4
+    }
+  ],
+  "type": "forge:add_spawns"
+}

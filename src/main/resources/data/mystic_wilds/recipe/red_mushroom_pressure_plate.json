@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": {
+      "item": "minecraft:red_mushroom_block"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "mystic_wilds:red_mushroom_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

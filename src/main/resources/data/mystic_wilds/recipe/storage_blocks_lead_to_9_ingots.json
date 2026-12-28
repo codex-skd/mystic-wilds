@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/lead"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:lead_ingot"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

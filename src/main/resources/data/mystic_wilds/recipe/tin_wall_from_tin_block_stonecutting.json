@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:tin_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:tin_wall"
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,17 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:tin_knife",
+  "name": "Tin Weapons",
+  "pages": [
+    {
+      "item": "mystic_wilds:tin_ingot",
+      "text": "Tin weapons are light and supple.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:tin_knife_from_ingots_tin",
+      "recipe2": "mystic_wilds:tin_sword",
+      "type": "crafting"
+    }
+  ]
+}

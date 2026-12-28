@@ -1,0 +1,11 @@
+{
+  "category": "mystic_wilds:metals_modifiers",
+  "icon": "mystic_wilds:copper_leggings",
+  "name": "Healthy",
+  "pages": [
+    {
+      "text": "Each item with the Healthy modifier that is made of copper will grant you an additional half-heart of health.",
+      "type": "text"
+    }
+  ]
+}

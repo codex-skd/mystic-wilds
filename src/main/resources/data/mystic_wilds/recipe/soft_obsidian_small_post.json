@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:soft_obsidian"
+    }
+  },
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:soft_obsidian_small_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

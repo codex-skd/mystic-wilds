@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:terracotta"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:terracotta_brick"
+  },
+  "type": "minecraft:stonecutting"
+}

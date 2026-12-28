@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_carapace": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "mystic_wilds:carapace"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:beetle_chestplate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_carapace",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:beetle_chestplate"
+    ]
+  }
+}

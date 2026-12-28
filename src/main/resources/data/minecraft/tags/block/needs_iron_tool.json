@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:silver_ore",
+    "mystic_wilds:deepslate_silver_ore",
+    "mystic_wilds:sapphire_ore",
+    "mystic_wilds:deepslate_sapphire_ore",
+    "mystic_wilds:sapphire_block",
+    "mystic_wilds:lead_block",
+    "mystic_wilds:orichalcum_block",
+    "mystic_wilds:silver_block"
+  ]
+}

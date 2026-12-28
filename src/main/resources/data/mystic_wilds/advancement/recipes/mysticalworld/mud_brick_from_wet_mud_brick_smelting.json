@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:mud_brick_from_wet_mud_brick_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wet_mud_brick": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mystic_wilds:wet_mud_brick"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_wet_mud_brick",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:mud_brick_from_wet_mud_brick_smelting"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "B": {
+      "tag": "forge:bones"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "BB ",
+    "BBB"
+  ],
+  "result": {
+    "id": "mystic_wilds:skeleton_bottom_1"
+  },
+  "type": "minecraft:crafting_shaped"
+}

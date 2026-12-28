@@ -1,0 +1,20 @@
+{
+  "key": {
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "X": {
+      "item": "minecraft:dirt"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XWX",
+    "XXX"
+  ],
+  "result": {
+    "count": 8,
+    "id": "mystic_wilds:wet_mud_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "mystic_wilds:vinegar"
+    },
+    {
+      "tag": "forge:cooked_seafood"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "mystic_wilds:fish_and_chips"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

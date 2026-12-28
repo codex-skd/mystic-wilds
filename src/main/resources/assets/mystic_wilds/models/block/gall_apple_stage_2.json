@@ -1,0 +1,91 @@
+{
+  "credit": "Made with Blockbench",
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "rotation": 180,
+          "texture": "#2",
+          "uv": [
+            7,
+            4,
+            9,
+            6
+          ]
+        },
+        "east": {
+          "rotation": 180,
+          "texture": "#2",
+          "uv": [
+            9,
+            2,
+            11,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#2",
+          "uv": [
+            7,
+            2,
+            9,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#2",
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        "up": {
+          "rotation": 180,
+          "texture": "#2",
+          "uv": [
+            7,
+            0,
+            9,
+            2
+          ]
+        },
+        "west": {
+          "rotation": 180,
+          "texture": "#2",
+          "uv": [
+            5,
+            2,
+            7,
+            4
+          ]
+        }
+      },
+      "from": [
+        7,
+        7,
+        14
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15,
+          16,
+          23
+        ]
+      },
+      "to": [
+        9,
+        9,
+        16
+      ]
+    }
+  ],
+  "parent": "block/block",
+  "textures": {
+    "2": "mystic_wilds:block/gall_apple",
+    "particle": "block/dark_oak_log"
+  }
+}

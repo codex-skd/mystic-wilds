@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:terracotta_brick"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:terracotta_brick_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/tan_sprout",
+  "spawners": [
+    {
+      "maxCount": 2,
+      "minCount": 1,
+      "type": "mystic_wilds:tan_sprout",
+      "weight": 2
+    }
+  ],
+  "type": "forge:add_spawns"
+}

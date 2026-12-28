@@ -1,0 +1,18 @@
+{
+  "key": {
+    "S": {
+      "tag": "forge:string"
+    },
+    "X": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "SS",
+    "XX"
+  ],
+  "result": {
+    "id": "minecraft:loom"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:spindle",
+  "name": "Spindle",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:spindle",
+      "text": "This spindle has around 64 uses by default, and can be used to convert silk cocoons into larger quantities than other forms of processing.",
+      "type": "crafting"
+    }
+  ]
+}

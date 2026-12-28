@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "tag": "forge:nuggets/lead"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "mystic_wilds:lead_ingot"
+  },
+  "type": "minecraft:crafting_shaped"
+}

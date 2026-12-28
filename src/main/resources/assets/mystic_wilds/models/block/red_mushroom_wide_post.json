@@ -1,0 +1,6 @@
+{
+  "parent": "mystic_wilds:block/wide_post",
+  "textures": {
+    "wall": "minecraft:block/red_mushroom_block"
+  }
+}

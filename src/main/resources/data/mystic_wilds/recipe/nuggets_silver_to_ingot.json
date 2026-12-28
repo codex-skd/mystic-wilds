@@ -1,0 +1,16 @@
+{
+  "key": {
+    "#": {
+      "tag": "forge:nuggets/silver"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "mystic_wilds:silver_ingot"
+  },
+  "type": "minecraft:crafting_shaped"
+}

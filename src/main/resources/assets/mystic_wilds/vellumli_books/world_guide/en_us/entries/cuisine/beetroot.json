@@ -1,0 +1,19 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:cooked_beetroot",
+  "name": "Cooked Beetroot",
+  "pages": [
+    {
+      "item": "mystic_wilds:cooked_beetroot",
+      "link_recipe": true,
+      "text": "Beetroot is delicious when roasted!",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_beetroot",
+      "text": "Beetroots can be cooked slowly over a campfire, in a furnace, or even more quickly in a smoker.",
+      "title": "Cooked Beetroot",
+      "type": "smelting"
+    }
+  ]
+}

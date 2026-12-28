@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "mystic_wilds:raw_squid"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_squid"
+  },
+  "type": "minecraft:smelting"
+}

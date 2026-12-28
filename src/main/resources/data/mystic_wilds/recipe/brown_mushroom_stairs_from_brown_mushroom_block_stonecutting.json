@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:brown_mushroom_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:brown_mushroom_stairs"
+  },
+  "type": "minecraft:stonecutting"
+}

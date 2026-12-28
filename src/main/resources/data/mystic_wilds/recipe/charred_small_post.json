@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:charred_planks"
+    }
+  },
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:charred_small_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

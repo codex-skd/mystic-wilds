@@ -1,0 +1,26 @@
+{
+  "key": {
+    "1": {
+      "item": "minecraft:cactus"
+    },
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "1S1",
+    "BWB",
+    "BSB"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:cactus_syrup"
+  },
+  "type": "minecraft:crafting_shaped"
+}

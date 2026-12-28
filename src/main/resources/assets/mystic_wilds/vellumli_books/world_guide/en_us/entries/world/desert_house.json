@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:world",
+  "icon": "minecraft:sandstone",
+  "name": "Desert House",
+  "pages": [
+    {
+      "text": "While an expanse of wilderness occasionally dotted with villages, you might also find a homely sandstone structure in which to live.",
+      "title": "Desert House",
+      "type": "text"
+    },
+    {
+      "images": [
+        "mystic_wilds:textures/desert_house.png"
+      ],
+      "text": "Some houses have rooftops, some have cellars.",
+      "title": "A desert house",
+      "type": "image"
+    }
+  ]
+}

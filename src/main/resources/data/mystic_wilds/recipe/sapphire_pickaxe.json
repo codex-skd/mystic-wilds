@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "X": {
+      "tag": "forge:gems/sapphire"
+    }
+  },
+  "pattern": [
+    "XXX",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "mystic_wilds:sapphire_pickaxe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

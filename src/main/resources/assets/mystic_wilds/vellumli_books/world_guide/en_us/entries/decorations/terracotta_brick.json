@@ -1,0 +1,40 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:terracotta_brick",
+  "name": "Terracotta Bricks",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:terracotta_brick",
+      "text": "Combine plain terracotta together to make bricks, or utilise a stonecutter.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:terracotta_brick_stairs",
+      "recipe2": "mystic_wilds:terracotta_brick_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:terracotta_brick_fence",
+      "recipe2": "mystic_wilds:terracotta_brick_fence_gate",
+      "title": "Fences & Gates",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:terracotta_brick_wide_post",
+      "recipe2": "mystic_wilds:terracotta_brick_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:terracotta_brick_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

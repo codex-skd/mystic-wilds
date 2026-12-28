@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "mystic_wilds:young_pearl",
+  "name": "Endermini",
+  "pages": [
+    {
+      "entity": "mystic_wilds:endermini",
+      "name": "Endermini",
+      "offset": 0.0,
+      "scale": 0.7,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: no.$(br)Taming: no.$(br2)These cute little creatures still don't like being looked at!",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:endermini",
+      "name": "Endermini",
+      "offset": 0,
+      "scale": 0.7,
+      "text": "These creatures often inhabit the End along with their larger siblings, the Endermen.",
+      "type": "entity"
+    }
+  ]
+}

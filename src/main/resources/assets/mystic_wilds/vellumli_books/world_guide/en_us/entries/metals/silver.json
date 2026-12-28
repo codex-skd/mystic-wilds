@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:metals",
+  "icon": "mystic_wilds:silver_ore",
+  "name": "Silver Ore",
+  "pages": [
+    {
+      "item": "mystic_wilds:silver_ore",
+      "link_recipe": true,
+      "text": "Silver is found in many of the same places that you would also discover gold. Similarly precious, it is slightly more durable than gold.",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:silver_ingot_from_smelting",
+      "text": "Silver ingots can be smelted with both a furnace and a blast furnace.",
+      "title": "Silver Ingots",
+      "type": "smelting"
+    }
+  ]
+}

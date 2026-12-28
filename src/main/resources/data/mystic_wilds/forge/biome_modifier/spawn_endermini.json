@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/endermini",
+  "spawners": [
+    {
+      "maxCount": 2,
+      "minCount": 1,
+      "type": "mystic_wilds:endermini",
+      "weight": 2
+    }
+  ],
+  "type": "forge:add_spawns"
+}

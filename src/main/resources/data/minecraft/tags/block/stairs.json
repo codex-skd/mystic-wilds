@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_stairs",
+    "mystic_wilds:red_mushroom_stairs",
+    "mystic_wilds:brown_mushroom_stairs",
+    "mystic_wilds:mushroom_stem_stairs",
+    "mystic_wilds:mushroom_inside_stairs",
+    "mystic_wilds:mud_block_stairs",
+    "mystic_wilds:mud_brick_stairs",
+    "mystic_wilds:terracotta_brick_stairs",
+    "mystic_wilds:iron_brick_stairs",
+    "mystic_wilds:soft_stone_stairs",
+    "mystic_wilds:blackened_stone_stairs",
+    "mystic_wilds:soft_obsidian_stairs",
+    "mystic_wilds:sapphire_stairs",
+    "mystic_wilds:lead_stairs",
+    "mystic_wilds:orichalcum_stairs",
+    "mystic_wilds:silver_stairs",
+    "mystic_wilds:tin_stairs",
+    "mystic_wilds:pearl_stairs",
+    "mystic_wilds:carapace_stairs"
+  ]
+}

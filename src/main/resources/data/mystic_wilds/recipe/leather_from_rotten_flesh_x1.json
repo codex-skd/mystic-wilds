@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:tannin_vial"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    }
+  ],
+  "result": {
+    "id": "minecraft:leather"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:mushroom_inside_block"
+  },
+  "result": {
+    "count": 2,
+    "id": "mystic_wilds:mushroom_inside_small_post"
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:raw_squid",
+  "name": "Squid",
+  "pages": [
+    {
+      "item": "mystic_wilds:raw_squid",
+      "link_recipe": true,
+      "text": "Raw squid tentacles may be found by slaughtering $(l:creatures/squid)squid$(). While edible raw, they can also be cooked.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_squid",
+      "text": "The process of preparing the squid tentacles for cooking results in an ample quantity of calamari, which themselves can be combined with other ingredients for an even more spectacular and mysterious experience!",
+      "title": "Calamari",
+      "type": "smelting"
+    },
+    {
+      "recipe": "mystic_wilds:epic_squid",
+      "text": "The purple goodness of this Epic Squid cannot be denied! While the cost to craft it is certainly high, it will satisfy almost any hunger and provide a significant amount of benefits in the process. Indeed, it can be eaten at any time purely for those benefits.",
+      "title": "Epic Squid",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "conditions": [
+    {
+      "condition": "mystic_wilds:block_tag",
+      "tag": "minecraft:leaves"
+    }
+  ],
+  "type": "mystic_wilds:silkworm_egg_drops"
+}

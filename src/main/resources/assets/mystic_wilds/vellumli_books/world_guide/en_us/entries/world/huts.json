@@ -1,0 +1,28 @@
+{
+  "category": "mystic_wilds:world",
+  "icon": "mystic_wilds:thatch",
+  "name": "Huts",
+  "pages": [
+    {
+      "text": "You will find several different types of huts in the wild, some of them livable and some of them slightly ruined.",
+      "title": "Huts",
+      "type": "text"
+    },
+    {
+      "images": [
+        "mystic_wilds:textures/hut.png"
+      ],
+      "text": "A nice place to call home.",
+      "title": "Huts in the Wild!",
+      "type": "image"
+    },
+    {
+      "images": [
+        "mystic_wilds:textures/ruined_hut.png"
+      ],
+      "text": "Fire has ruined this hut.",
+      "title": "A ruined hut",
+      "type": "image"
+    }
+  ]
+}

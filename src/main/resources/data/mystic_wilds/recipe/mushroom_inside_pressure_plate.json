@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:mushroom_inside_block"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "mystic_wilds:mushroom_inside_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

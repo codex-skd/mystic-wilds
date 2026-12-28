@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:pearl_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:pearl_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}
