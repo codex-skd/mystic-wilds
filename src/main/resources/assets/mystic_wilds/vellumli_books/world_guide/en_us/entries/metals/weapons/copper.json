@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:copper_knife",
+  "name": "Copper Weapons",
+  "pages": [
+    {
+      "item": "minecraft:copper_ingot",
+      "text": "Copper ingots can be crafted into a variety of weapons.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:copper_knife_from_ingots_copper",
+      "recipe2": "mystic_wilds:copper_sword",
+      "title": "Copper Weapons",
+      "type": "crafting"
+    }
+  ]
+}

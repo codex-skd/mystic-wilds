@@ -1,0 +1,11 @@
+{
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": {
+    "tag": "c:raw_materials/silver"
+  },
+  "result": {
+    "id": "mystic_wilds:silver_ingot"
+  },
+  "type": "minecraft:blasting"
+}

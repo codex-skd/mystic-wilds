@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:ingots/lead"
+    }
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "mystic_wilds:lead_boots"
+  },
+  "type": "minecraft:crafting_shaped"
+}

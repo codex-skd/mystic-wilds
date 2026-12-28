@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:metals",
+  "icon": "mystic_wilds:sapphire_ore",
+  "name": "Sapphire Ore",
+  "pages": [
+    {
+      "item": "mystic_wilds:sapphire_ore",
+      "link_recipe": true,
+      "text": "Sapphire can be found at similar depths to diamond and with a similar rarity. When mined with the Fortune enchantment, it gives considerably higher yield, although ",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:sapphire_from_smelting",
+      "text": "Sapphire ore that has been obtained can also be smelted to gain a single gem, either in a furnace or a blast furnace.",
+      "title": "Sapphire Gems",
+      "type": "smelting"
+    }
+  ]
+}

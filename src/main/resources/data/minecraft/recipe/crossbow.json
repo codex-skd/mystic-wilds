@@ -1,0 +1,25 @@
+{
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "S": {
+      "tag": "c:strings"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "X": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    "XIX",
+    "STS",
+    " X "
+  ],
+  "result": {
+    "id": "minecraft:crossbow"
+  },
+  "type": "minecraft:crafting_shaped"
+}

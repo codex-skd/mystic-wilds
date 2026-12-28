@@ -1,0 +1,6 @@
+{
+  "description": "Each of these mystical metals have a variety of modifiers associated with them, whether in tool form, in weapon form or in armor form.",
+  "icon": "mystic_wilds:sapphire",
+  "name": "Modifiers",
+  "parent": "mystic_wilds:metals"
+}

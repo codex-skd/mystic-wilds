@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "mystic_wilds:mud_brick"
+    }
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "mystic_wilds:mud_brick_fence_gate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

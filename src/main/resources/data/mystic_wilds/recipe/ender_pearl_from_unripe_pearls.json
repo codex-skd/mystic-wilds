@@ -1,0 +1,35 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    },
+    {
+      "item": "mystic_wilds:young_pearl"
+    }
+  ],
+  "result": {
+    "id": "minecraft:ender_pearl"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

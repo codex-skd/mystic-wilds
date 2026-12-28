@@ -1,0 +1,6 @@
+{
+  "parent": "mystic_wilds:block/wide_post",
+  "textures": {
+    "wall": "mystic_wilds:block/iron_brick"
+  }
+}

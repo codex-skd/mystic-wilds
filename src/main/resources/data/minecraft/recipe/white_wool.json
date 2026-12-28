@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:strings"
+    }
+  },
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "result": {
+    "id": "minecraft:white_wool"
+  },
+  "type": "minecraft:crafting_shaped"
+}

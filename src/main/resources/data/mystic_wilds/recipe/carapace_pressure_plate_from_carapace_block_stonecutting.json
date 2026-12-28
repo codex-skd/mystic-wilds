@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:carapace_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:carapace_pressure_plate"
+  },
+  "type": "minecraft:stonecutting"
+}

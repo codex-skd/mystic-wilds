@@ -1,0 +1,11 @@
+{
+  "cookingtime": 100,
+  "experience": 0.125,
+  "ingredient": {
+    "tag": "c:ores/tin"
+  },
+  "result": {
+    "id": "mystic_wilds:tin_ingot"
+  },
+  "type": "minecraft:blasting"
+}

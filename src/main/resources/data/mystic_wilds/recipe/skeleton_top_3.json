@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:skeleton_top_2"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:skeleton_top_3"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,18 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/lead"
+    }
+  },
+  "pattern": [
+    " X",
+    "S "
+  ],
+  "result": {
+    "id": "mystic_wilds:lead_knife"
+  },
+  "type": "minecraft:crafting_shaped"
+}

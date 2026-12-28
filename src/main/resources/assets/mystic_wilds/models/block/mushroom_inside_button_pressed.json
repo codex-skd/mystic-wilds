@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "mystic_wilds:block/mushroom_inside_block"
+  }
+}

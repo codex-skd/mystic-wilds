@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/frog",
+  "spawners": [
+    {
+      "maxCount": 4,
+      "minCount": 2,
+      "type": "mystic_wilds:frog",
+      "weight": 6
+    }
+  ],
+  "type": "neoforge:add_spawns"
+}

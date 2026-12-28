@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "has_mushroom_inside_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mystic_wilds:mushroom_inside_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:mushroom_inside_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_mushroom_inside_block",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:mushroom_inside_wall"
+    ]
+  }
+}

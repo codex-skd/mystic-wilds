@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:antlers"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:bone_meal"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

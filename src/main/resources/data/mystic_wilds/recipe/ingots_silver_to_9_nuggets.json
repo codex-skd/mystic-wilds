@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:silver_nugget"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

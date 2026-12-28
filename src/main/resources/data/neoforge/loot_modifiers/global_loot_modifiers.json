@@ -1,0 +1,15 @@
+{
+  "entries": [
+    "mystic_wilds:aubergine_from_grass",
+    "mystic_wilds:aubergine_from_tall_grass",
+    "mystic_wilds:silk_worms_from_leaves",
+    "mystic_wilds:add_loot_abandoned_mineshaft",
+    "mystic_wilds:add_loot_desert_pyramid",
+    "mystic_wilds:add_loot_glow_squid",
+    "mystic_wilds:add_loot_jungle_temple",
+    "mystic_wilds:add_loot_simple_dungeon",
+    "mystic_wilds:add_loot_squid",
+    "mystic_wilds:add_loot_woodland_mansion"
+  ],
+  "replace": false
+}

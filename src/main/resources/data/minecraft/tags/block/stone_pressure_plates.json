@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_pressure_plate",
+    "mystic_wilds:mud_block_pressure_plate",
+    "mystic_wilds:mud_brick_pressure_plate",
+    "mystic_wilds:terracotta_brick_pressure_plate",
+    "mystic_wilds:iron_brick_pressure_plate",
+    "mystic_wilds:soft_stone_pressure_plate",
+    "mystic_wilds:blackened_stone_pressure_plate",
+    "mystic_wilds:soft_obsidian_pressure_plate",
+    "mystic_wilds:sapphire_pressure_plate",
+    "mystic_wilds:copper_pressure_plate",
+    "mystic_wilds:lead_pressure_plate",
+    "mystic_wilds:orichalcum_pressure_plate",
+    "mystic_wilds:silver_pressure_plate",
+    "mystic_wilds:tin_pressure_plate",
+    "mystic_wilds:pearl_pressure_plate",
+    "mystic_wilds:carapace_pressure_plate"
+  ]
+}

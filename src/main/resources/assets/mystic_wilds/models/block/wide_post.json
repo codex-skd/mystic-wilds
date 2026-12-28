@@ -1,0 +1,62 @@
+{
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        135,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "__comment": "Center post",
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#wall"
+        },
+        "east": {
+          "texture": "#wall"
+        },
+        "north": {
+          "texture": "#wall"
+        },
+        "south": {
+          "texture": "#wall"
+        },
+        "up": {
+          "cullface": "up",
+          "texture": "#wall"
+        },
+        "west": {
+          "texture": "#wall"
+        }
+      },
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ]
+    }
+  ],
+  "parent": "block/block",
+  "textures": {
+    "particle": "#wall"
+  }
+}

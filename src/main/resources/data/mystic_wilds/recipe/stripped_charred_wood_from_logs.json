@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:stripped_charred_log"
+    },
+    {
+      "item": "mystic_wilds:stripped_charred_log"
+    },
+    {
+      "item": "mystic_wilds:stripped_charred_log"
+    },
+    {
+      "item": "mystic_wilds:stripped_charred_log"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:stripped_charred_wood"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

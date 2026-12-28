@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/raw_silver"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:raw_silver"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

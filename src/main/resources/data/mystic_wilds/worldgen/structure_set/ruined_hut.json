@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 8266497,
+    "separation": 35,
+    "spacing": 70,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "mystic_wilds:ruined_hut",
+      "weight": 1
+    }
+  ]
+}

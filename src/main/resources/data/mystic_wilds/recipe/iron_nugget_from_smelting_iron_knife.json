@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "mystic_wilds:iron_knife"
+  },
+  "result": {
+    "id": "minecraft:iron_nugget"
+  },
+  "type": "minecraft:smelting"
+}

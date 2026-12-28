@@ -1,0 +1,36 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "mystic_wilds:clam_bucket",
+  "name": "Clam",
+  "pages": [
+    {
+      "entity": "mystic_wilds:clam",
+      "name": "Clam",
+      "offset": 0.3,
+      "scale": 0.7,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: Not breedable.$(br)Taming: Not tameable.$(br2)See $(l:creatures/clam#farming)Clam Farming$() for renewable ways to obtain items from clams.",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:clam",
+      "name": "Clam",
+      "offset": 0.3,
+      "scale": 0.7,
+      "text": "They produce particles when mature and can be transported via $(l:items/clam_bucket)clam bucket$().",
+      "type": "entity"
+    },
+    {
+      "anchor": "farming",
+      "text": "Clams are a renewable source of ender and lustrous pearls. Like fish and other aquatic animals, clams will despawn if left alone.$(br2)You can use a bucket of water on a clam to obtain a $(l:items/clam_bucket)clam bucket$(). This allows for easy transportation and prevents despawning.$(br2)Once you have obtained a $(l:decorations/pearl)lustrous pearl$(), you can craft a $(l:items/pearleporter)Pearleporter$(), which allows",
+      "title": "Clam Farming",
+      "type": "text"
+    },
+    {
+      "text": "you to harvest from mature clams without harming them.$(br2)Mature clams will emit particles: either bubbles for regular clams, or ender particles for ender clams.",
+      "type": "text"
+    }
+  ]
+}

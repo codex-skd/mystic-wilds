@@ -1,0 +1,11 @@
+{
+  "category": "mystic_wilds:metals_modifiers",
+  "icon": "mystic_wilds:lead_helmet",
+  "name": "Weighty",
+  "pages": [
+    {
+      "text": "Lead, being an extremely heavy metal, also makes it harder for others to move you.$(br2)Each piece of lead armor that you wear increases your knockback resistance.",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:blackened_stone"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:blackened_stone_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

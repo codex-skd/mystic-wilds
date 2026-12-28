@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:soft_obsidian",
+  "name": "Soft Obsidian",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_obsidian",
+      "text": "Combining hard obsidian with a soft type of stone produces a muted but more malleable decorative block.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_obsidian_stairs",
+      "recipe2": "mystic_wilds:soft_obsidian_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_obsidian_wide_post",
+      "recipe2": "mystic_wilds:soft_obsidian_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_obsidian_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

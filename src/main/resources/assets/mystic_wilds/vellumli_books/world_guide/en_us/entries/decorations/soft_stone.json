@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:soft_stone",
+  "name": "Soft Stone",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_stone",
+      "text": "A decorative form of stone that is surprisingly soft and easy to work with.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_stone_stairs",
+      "recipe2": "mystic_wilds:soft_stone_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_stone_wide_post",
+      "recipe2": "mystic_wilds:soft_stone_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:soft_stone_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

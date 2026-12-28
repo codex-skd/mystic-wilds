@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:young_pearl",
+  "name": "Young Pearls",
+  "pages": [
+    {
+      "item": "mystic_wilds:young_pearl",
+      "link_recipe": true,
+      "text": "Young pearls can be found dropped by the unripe young of the Endermen, known as $(l:creatures/endermini)Endermini$().",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:ender_pearl_from_unripe_pearls",
+      "text": "When used as an item, it will randomly teleport you. It can be crafted with 8 others to make an ender pearl.",
+      "title": "Ender Pearl",
+      "type": "crafting"
+    }
+  ]
+}

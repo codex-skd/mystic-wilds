@@ -1,0 +1,18 @@
+{
+  "damage_amount": 1,
+  "damage_item": {
+    "item": "minecraft:flint_and_steel"
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "item": "minecraft:flint_and_steel"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:charred_log"
+  },
+  "type": "mystic_wilds:shapeless_damage_recipe"
+}

@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:orichalcum_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:orichalcum_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

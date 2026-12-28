@@ -1,0 +1,38 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:cooked_aubergine"
+    },
+    {
+      "base": {
+        "tag": "c:vegetables"
+      },
+      "subtracted": {
+        "item": "mystic_wilds:aubergine"
+      },
+      "type": "neoforge:difference"
+    },
+    {
+      "base": {
+        "tag": "c:vegetables"
+      },
+      "subtracted": {
+        "item": "mystic_wilds:aubergine"
+      },
+      "type": "neoforge:difference"
+    },
+    {
+      "base": {
+        "tag": "c:cooked_vegetables"
+      },
+      "subtracted": {
+        "item": "mystic_wilds:cooked_aubergine"
+      },
+      "type": "neoforge:difference"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:stuffed_aubergine"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

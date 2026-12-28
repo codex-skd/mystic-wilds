@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:strings"
+    },
+    "X": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " XS",
+    "X S",
+    " XS"
+  ],
+  "result": {
+    "id": "minecraft:bow"
+  },
+  "type": "minecraft:crafting_shaped"
+}

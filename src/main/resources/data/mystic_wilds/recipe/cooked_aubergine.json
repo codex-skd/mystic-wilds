@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "c:crops/eggplant"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_aubergine"
+  },
+  "type": "minecraft:smelting"
+}

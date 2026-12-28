@@ -1,0 +1,11 @@
+{
+  "cookingtime": 100,
+  "experience": 0.125,
+  "ingredient": {
+    "tag": "c:ores/sapphire"
+  },
+  "result": {
+    "id": "mystic_wilds:sapphire"
+  },
+  "type": "minecraft:blasting"
+}

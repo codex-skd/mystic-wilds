@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mixins]]
+    config = "mystic_wilds.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+credits="Mystical World by Noobanidus, EpicSquid, Martacus and Davoleo; see NOTICE and ART_LICENSE for art credits"
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[dependencies.mystic_wilds]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mystic_wilds]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mystic_wilds]]
+    modId="vellumli"
+    type="optional"
+    versionRange="[0.0.0-beta.1,)"
+    ordering="AFTER"
+    side="BOTH"

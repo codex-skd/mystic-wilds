@@ -1,0 +1,19 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:cooked_venison",
+  "name": "Venison",
+  "pages": [
+    {
+      "item": "mystic_wilds:venison",
+      "link_recipe": true,
+      "text": "Venison can be gathered from $(l:creatures/deer)deer$() and cooked into a hearty meal.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_venison",
+      "text": "Cooked form of the raw meat can also be obtained from deer that were killed while burning or with fire damage.",
+      "title": "Cooked Venison",
+      "type": "smelting"
+    }
+  ]
+}

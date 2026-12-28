@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:copper_helmet",
+  "name": "Copper Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:copper_helmet",
+      "text": "This shiny orange metal makes durable armor that grants $(l:metals/modifiers/healthy)Healthy$().",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:copper_helmet",
+      "recipe2": "mystic_wilds:copper_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:copper_leggings",
+      "recipe2": "mystic_wilds:copper_boots",
+      "type": "crafting"
+    }
+  ]
+}

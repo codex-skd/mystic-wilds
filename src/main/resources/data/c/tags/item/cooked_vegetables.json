@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:cooked_beetroot",
+    "mystic_wilds:cooked_carrot",
+    "mystic_wilds:cooked_aubergine",
+    "minecraft:baked_potato"
+  ]
+}

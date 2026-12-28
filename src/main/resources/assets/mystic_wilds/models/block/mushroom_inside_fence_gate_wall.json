@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate_wall",
+  "textures": {
+    "texture": "mystic_wilds:block/mushroom_inside_block"
+  }
+}

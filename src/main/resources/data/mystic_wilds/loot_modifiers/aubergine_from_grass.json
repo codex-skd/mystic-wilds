@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "chance": 0.1,
+      "condition": "minecraft:random_chance"
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:match_tool",
+        "predicate": {
+          "items": "minecraft:shears"
+        }
+      }
+    },
+    {
+      "block": "minecraft:short_grass",
+      "condition": "minecraft:block_state_property"
+    }
+  ],
+  "type": "mystic_wilds:aubergine_seed_drops"
+}

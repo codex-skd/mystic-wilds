@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:copper_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:copper_button"
+  },
+  "type": "minecraft:stonecutting"
+}

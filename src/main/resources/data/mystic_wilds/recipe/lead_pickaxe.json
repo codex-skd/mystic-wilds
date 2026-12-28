@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/lead"
+    }
+  },
+  "pattern": [
+    "XXX",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "mystic_wilds:lead_pickaxe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

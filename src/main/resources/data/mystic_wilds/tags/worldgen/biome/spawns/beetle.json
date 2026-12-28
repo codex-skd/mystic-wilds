@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "#minecraft:is_jungle",
+    "#minecraft:is_forest",
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
+  ]
+}

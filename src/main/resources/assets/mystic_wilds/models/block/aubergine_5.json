@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "mystic_wilds:block/aubergine_5",
+    "particle": "mystic_wilds:block/aubergine_5"
+  }
+}

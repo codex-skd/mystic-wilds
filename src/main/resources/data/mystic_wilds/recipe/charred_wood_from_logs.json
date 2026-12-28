@@ -1,0 +1,21 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:charred_log"
+    },
+    {
+      "item": "mystic_wilds:charred_log"
+    },
+    {
+      "item": "mystic_wilds:charred_log"
+    },
+    {
+      "item": "mystic_wilds:charred_log"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:charred_wood"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:soft_obsidian"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:soft_obsidian_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

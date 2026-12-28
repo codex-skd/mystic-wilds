@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/mushroom_stem_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/stem_mushroom_full"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/mushroom_stem_slab_top"
+    }
+  }
+}

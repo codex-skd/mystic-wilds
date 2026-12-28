@@ -1,0 +1,13 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:clam_bucket",
+  "name": "Clam Bucket",
+  "pages": [
+    {
+      "item": "mystic_wilds:clam_bucket",
+      "link_recipe": true,
+      "text": "Right-clicking a clam with a water bucket will pick the clam up.$(br2)Its maturity and whether or not it is an ender clam will be retained.",
+      "type": "spotlight"
+    }
+  ]
+}

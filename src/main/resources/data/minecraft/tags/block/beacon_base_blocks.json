@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:sapphire_block",
+    "mystic_wilds:lead_block",
+    "mystic_wilds:orichalcum_block",
+    "mystic_wilds:silver_block",
+    "mystic_wilds:tin_block",
+    "mystic_wilds:pearl_block"
+  ]
+}

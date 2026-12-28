@@ -1,0 +1,22 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "T": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "X": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    " S ",
+    "XXX",
+    " T "
+  ],
+  "result": {
+    "id": "mystic_wilds:spindle"
+  },
+  "type": "minecraft:crafting_shaped"
+}

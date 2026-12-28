@@ -1,0 +1,33 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:orichalcum_stairs",
+  "name": "Orichalcum Decoration",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:ingots_orichalcum_to_storage_block",
+      "text": "While mainly serving a purpose as storage, blocks of orichalcum can also be crafted into various decorative elements.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:orichalcum_stairs",
+      "recipe2": "mystic_wilds:orichalcum_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:orichalcum_wide_post",
+      "recipe2": "mystic_wilds:orichalcum_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:orichalcum_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "B": {
+      "tag": "c:bones"
+    }
+  },
+  "pattern": [
+    "BBB",
+    " BB",
+    "BBB"
+  ],
+  "result": {
+    "id": "mystic_wilds:skeleton_top_1"
+  },
+  "type": "minecraft:crafting_shaped"
+}

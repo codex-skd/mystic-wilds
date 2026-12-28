@@ -1,0 +1,22 @@
+Mystic Wilds
+============
+
+Mystic Wilds is a port of Mystical World (Minecraft 1.18.2, Forge) by Noobanidus, EpicSquid,
+Martacus and Davoleo to Minecraft 1.21.1 (Forge, then NeoForge).
+The code and assets have been modified (renamed, ported to the 1.21.1 APIs).
+Licensed under the MIT License (see LICENSE), as declared on the original CurseForge project.
+
+Lineage
+-------
+- Mystical World by Noobanidus, EpicSquid, Martacus and Davoleo, MIT.
+  Original project: https://github.com/EpicSquid/MysticalWorld (CurseForge project 282940).
+  This port started from Mystical World 0.4.7.28 for 1.18.2 (see docs/UPSTREAM.md).
+
+Art credits
+-----------
+The original repository ships an ART_LICENSE ("All Rights Reserved by their respective artists,
+used with explicit permission") and a CREDITS.md. Both are kept in this repository (ART_LICENSE)
+and the original artist credits are kept in docs/CREDITS_ORIGINAL.md. If any artist asks for their work to be
+removed, it will be removed or replaced.
+
+Mystic Wilds is unofficial and is not affiliated with or endorsed by the authors above.

@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "item": "mystic_wilds:venison"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_venison"
+  },
+  "type": "minecraft:smelting"
+}

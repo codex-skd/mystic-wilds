@@ -1,0 +1,11 @@
+{
+  "cookingtime": 100,
+  "experience": 0.05,
+  "ingredient": {
+    "item": "mystic_wilds:assorted_seeds"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_seeds"
+  },
+  "type": "minecraft:smoking"
+}

@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:copper_wide_post",
+  "name": "Copper Decoration",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "minecraft:copper_block",
+      "text": "Blocks of copper can also be crafted into various decorative elements.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:copper_wide_post",
+      "recipe2": "mystic_wilds:copper_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    }
+  ]
+}

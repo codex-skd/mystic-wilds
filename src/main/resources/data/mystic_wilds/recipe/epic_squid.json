@@ -1,0 +1,23 @@
+{
+  "key": {
+    "A": {
+      "tag": "mystic_wilds:gems"
+    },
+    "C": {
+      "item": "mystic_wilds:cooked_squid"
+    },
+    "E": {
+      "tag": "c:gems/emerald"
+    }
+  },
+  "pattern": [
+    "CAC",
+    "AEA",
+    "CAC"
+  ],
+  "result": {
+    "count": 2,
+    "id": "mystic_wilds:epic_squid"
+  },
+  "type": "minecraft:crafting_shaped"
+}

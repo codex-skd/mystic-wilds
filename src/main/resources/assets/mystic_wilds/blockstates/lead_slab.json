@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/lead_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/lead_block"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/lead_slab_top"
+    }
+  }
+}

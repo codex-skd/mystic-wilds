@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/pearl"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:lustrous_pearl"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:sapphire_block"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "mystic_wilds:sapphire_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

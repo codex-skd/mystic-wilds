@@ -1,0 +1,13 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:silkworm_egg",
+  "name": "Silkworm Egg",
+  "pages": [
+    {
+      "item": "mystic_wilds:silkworm_egg",
+      "link_recipe": true,
+      "text": "Eggs can rarely be found when breaking leaves, and can be used to create $(l:creatures/silkworm)silkworms$().",
+      "type": "spotlight"
+    }
+  ]
+}

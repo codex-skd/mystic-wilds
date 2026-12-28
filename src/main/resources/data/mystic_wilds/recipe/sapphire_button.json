@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:sapphire_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:sapphire_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

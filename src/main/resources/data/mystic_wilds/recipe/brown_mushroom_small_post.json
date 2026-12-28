@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "item": "minecraft:brown_mushroom_block"
+    }
+  },
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:brown_mushroom_small_post"
+  },
+  "type": "minecraft:crafting_shaped"
+}

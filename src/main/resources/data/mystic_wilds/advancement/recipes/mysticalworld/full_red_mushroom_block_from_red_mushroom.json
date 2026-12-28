@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystic_wilds:full_red_mushroom_block_from_red_mushroom"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_vanilla_red_mushroom": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:red_mushroom_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_vanilla_red_mushroom",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystic_wilds:full_red_mushroom_block_from_red_mushroom"
+    ]
+  }
+}

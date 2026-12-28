@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystic_wilds:block/silver_slab"
+    },
+    "type=double": {
+      "model": "mystic_wilds:block/silver_block"
+    },
+    "type=top": {
+      "model": "mystic_wilds:block/silver_slab_top"
+    }
+  }
+}

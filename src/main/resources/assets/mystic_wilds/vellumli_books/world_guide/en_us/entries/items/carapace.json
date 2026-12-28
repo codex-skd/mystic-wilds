@@ -1,0 +1,13 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:carapace",
+  "name": "Carapace",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:blue_dye",
+      "text": "A $(l:creatures/beetle)beetle$() carapace can be converted into blue dye.",
+      "type": "crafting"
+    }
+  ]
+}

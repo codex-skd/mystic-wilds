@@ -1,0 +1,6 @@
+{
+  "parent": "mystic_wilds:block/narrow_post",
+  "textures": {
+    "wall": "mystic_wilds:block/thatch"
+  }
+}

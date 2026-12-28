@@ -1,0 +1,17 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:tin_block"
+    }
+  },
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:tin_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "functions": [
+            {
+              "count": 1,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "mystic_wilds:antlers",
+          "type": "minecraft:item",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 50
+        }
+      ],
+      "name": "main",
+      "rolls": 1
+    }
+  ],
+  "type": "minecraft:chest"
+}

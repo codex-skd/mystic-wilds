@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#c:dusts/copper",
+    "#c:dusts/lead",
+    "#c:dusts/orichalcum",
+    "#c:dusts/silver",
+    "#c:dusts/tin",
+    "#c:dusts/gold",
+    "#c:dusts/iron"
+  ]
+}

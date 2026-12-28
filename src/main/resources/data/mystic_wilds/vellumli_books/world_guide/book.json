@@ -1,0 +1,17 @@
+{
+  "book_texture": "mystic_wilds:textures/gui/book.png",
+  "creative_tab": "mystic_wilds:mystic_wilds",
+  "custom_book_item": "mystic_wilds:encyclopedia",
+  "dont_generate_book": true,
+  "filler_texture": "mystic_wilds:textures/gui/book_filler.png",
+  "landing_text": "It's a very mysterious world out there!$(br2)This tome will guide you through strange creatures, delightful cuisine and the mystical treasures that you will come across!",
+  "macros": {
+    "$(info)": "$(thing)$(bold)$(t:Important Detail)[!]$()",
+    "$(warning)": "$(#f00)$(bold)$(t:Warning)[!]$()"
+  },
+  "model": "mystic_wilds:encyclopedia",
+  "name": "Encyclopædia Mysticum",
+  "show_progress": false,
+  "use_resource_pack": true,
+  "version": 1
+}

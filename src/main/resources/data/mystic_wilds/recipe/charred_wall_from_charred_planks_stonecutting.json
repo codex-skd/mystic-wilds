@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:charred_planks"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:charred_wall"
+  },
+  "type": "minecraft:stonecutting"
+}

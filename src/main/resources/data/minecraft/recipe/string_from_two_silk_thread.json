@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:silk_thread"
+    },
+    {
+      "item": "mystic_wilds:silk_thread"
+    }
+  ],
+  "result": {
+    "id": "minecraft:string"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

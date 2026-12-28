@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:silver_helmet",
+  "name": "Silver Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:silver_helmet",
+      "text": "Silver armor provides spiritual as well as physical protection, granting $(l:metals/modifiers/smiting_blessed)Blessed$().",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:silver_helmet",
+      "recipe2": "mystic_wilds:silver_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:silver_leggings",
+      "recipe2": "mystic_wilds:silver_boots",
+      "type": "crafting"
+    }
+  ]
+}

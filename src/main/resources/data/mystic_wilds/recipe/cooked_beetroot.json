@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "c:crops/beetroot"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_beetroot"
+  },
+  "type": "minecraft:smelting"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:aubergine_salad",
+  "name": "Salad",
+  "pages": [
+    {
+      "recipe": "mystic_wilds:aubergine_salad",
+      "text": "Salads to fill your bowl and fill your stomach!",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:beetroot_salad",
+      "recipe2": "mystic_wilds:cactus_dandelion_salad",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:dandelion_cornflower_salad",
+      "recipe2": "mystic_wilds:stewed_eggplant",
+      "type": "crafting"
+    }
+  ]
+}

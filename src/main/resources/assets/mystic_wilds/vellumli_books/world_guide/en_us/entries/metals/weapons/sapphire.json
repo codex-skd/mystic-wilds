@@ -1,0 +1,18 @@
+{
+  "category": "mystic_wilds:metals_weapons",
+  "icon": "mystic_wilds:sapphire_knife",
+  "name": "Sapphire Weapons",
+  "pages": [
+    {
+      "item": "mystic_wilds:sapphire",
+      "text": "Sapphire gems can be crafted into delicate but powerful weapons that deal great damage against most foes.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:sapphire_knife_from_gems_sapphire",
+      "recipe2": "mystic_wilds:sapphire_sword",
+      "title": "Sapphire Weapons",
+      "type": "crafting"
+    }
+  ]
+}

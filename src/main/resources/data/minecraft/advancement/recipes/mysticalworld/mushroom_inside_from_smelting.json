@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_mushroom": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "c:mushroom_blocks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:mushroom_inside_from_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_mushroom",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:mushroom_inside_from_smelting"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "mystic_wilds:orichalcum_items"
+  },
+  "result": {
+    "id": "mystic_wilds:orichalcum_nugget"
+  },
+  "type": "minecraft:smelting"
+}

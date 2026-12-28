@@ -1,0 +1,18 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "tag": "mystic_wilds:sugars"
+    },
+    {
+      "tag": "mystic_wilds:proteins"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:wasp_attractant"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

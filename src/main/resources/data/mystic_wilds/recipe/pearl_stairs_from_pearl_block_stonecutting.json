@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:pearl_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:pearl_stairs"
+  },
+  "type": "minecraft:stonecutting"
+}

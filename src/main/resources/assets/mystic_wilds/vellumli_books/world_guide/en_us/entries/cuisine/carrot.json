@@ -1,0 +1,25 @@
+{
+  "category": "mystic_wilds:cuisine",
+  "icon": "mystic_wilds:cooked_carrot",
+  "name": "Carrot Recipes",
+  "pages": [
+    {
+      "item": "mystic_wilds:cooked_carrot",
+      "link_recipe": true,
+      "text": "Like beetroots, carrots can also be roasted. You can also slice them into a smaller, more convenient snack!",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:cooked_carrot",
+      "text": "Carrots can be cooked slowly over a campfire, in a furnace, or even more quickly in a smoker.",
+      "title": "Cooked Carrot",
+      "type": "smelting"
+    },
+    {
+      "recipe": "mystic_wilds:sliced_carrot",
+      "text": "Knives can be used to slice carrots into quickly-eaten snacks!",
+      "title": "Sliced Carrot",
+      "type": "crafting"
+    }
+  ]
+}

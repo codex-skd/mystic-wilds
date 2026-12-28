@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:lead_axe",
+    "mystic_wilds:lead_hoe",
+    "mystic_wilds:lead_knife",
+    "mystic_wilds:lead_pickaxe",
+    "mystic_wilds:lead_shovel",
+    "mystic_wilds:lead_sword",
+    "mystic_wilds:lead_helmet",
+    "mystic_wilds:lead_chestplate",
+    "mystic_wilds:lead_leggings",
+    "mystic_wilds:lead_boots"
+  ]
+}

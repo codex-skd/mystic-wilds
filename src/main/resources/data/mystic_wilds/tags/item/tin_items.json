@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:tin_axe",
+    "mystic_wilds:tin_hoe",
+    "mystic_wilds:tin_knife",
+    "mystic_wilds:tin_pickaxe",
+    "mystic_wilds:tin_shovel",
+    "mystic_wilds:tin_sword",
+    "mystic_wilds:tin_helmet",
+    "mystic_wilds:tin_chestplate",
+    "mystic_wilds:tin_leggings",
+    "mystic_wilds:tin_boots"
+  ]
+}

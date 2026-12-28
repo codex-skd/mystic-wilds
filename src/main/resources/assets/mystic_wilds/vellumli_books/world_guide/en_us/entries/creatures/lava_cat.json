@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "minecraft:lava_bucket",
+  "name": "Lava Cat",
+  "pages": [
+    {
+      "entity": "mystic_wilds:lava_cat",
+      "name": "Lava Cat",
+      "offset": -0.3,
+      "scale": 0.5,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: with blaze powder.$(br)Taming: with blaze rods.$(br2)Dousing with water will transform these felines into obsidian!",
+      "type": "text"
+    },
+    {
+      "entity": "mystic_wilds:lava_cat",
+      "name": "Lava Cat",
+      "offset": -0.3,
+      "scale": 0.5,
+      "text": "Likewise, a trip into lava will revert them.",
+      "type": "entity"
+    }
+  ]
+}

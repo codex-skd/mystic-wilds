@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:aubergine"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:aubergine_seeds"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

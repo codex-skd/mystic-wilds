@@ -1,0 +1,32 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:crops/aubergine"
+    },
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "C": {
+      "item": "minecraft:carrot"
+    },
+    "P": {
+      "item": "minecraft:apple"
+    },
+    "R": {
+      "item": "minecraft:beetroot"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "ARC",
+    "BPB",
+    "BWB"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:vegetable_juice"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/silver"
+    }
+  },
+  "pattern": [
+    "X",
+    "S",
+    "S"
+  ],
+  "result": {
+    "id": "mystic_wilds:silver_shovel"
+  },
+  "type": "minecraft:crafting_shaped"
+}

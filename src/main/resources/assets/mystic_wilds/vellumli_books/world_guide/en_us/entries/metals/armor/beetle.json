@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:beetle_chestplate",
+  "name": "Beetle Armor",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:beetle_helmet",
+      "recipe2": "mystic_wilds:beetle_chestplate",
+      "text": "Carapace can be used to craft fearsome armor.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:beetle_leggings",
+      "recipe2": "mystic_wilds:beetle_boots",
+      "type": "crafting"
+    }
+  ]
+}

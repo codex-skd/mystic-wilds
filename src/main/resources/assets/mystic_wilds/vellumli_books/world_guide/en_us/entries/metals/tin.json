@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:metals",
+  "icon": "mystic_wilds:tin_ore",
+  "name": "Tin Ore",
+  "pages": [
+    {
+      "item": "mystic_wilds:tin_ore",
+      "link_recipe": true,
+      "text": "A softer and more flexible material, this ore is commonly found near the surface.",
+      "type": "spotlight"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:tin_ingot_from_smelting",
+      "text": "Tin ore can be smelted into ingots using both the furnace and the blast furnace.",
+      "title": "Tin Ingots",
+      "type": "smelting"
+    }
+  ]
+}

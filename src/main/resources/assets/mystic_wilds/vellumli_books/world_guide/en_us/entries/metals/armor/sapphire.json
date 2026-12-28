@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:sapphire_helmet",
+  "name": "Sapphire Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:sapphire_helmet",
+      "text": "Dense, beautiful and prized by many, sapphire armor grants $(l:metals/modifiers/serendipity)Serendipity$().",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:sapphire_helmet",
+      "recipe2": "mystic_wilds:sapphire_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:sapphire_leggings",
+      "recipe2": "mystic_wilds:sapphire_boots",
+      "type": "crafting"
+    }
+  ]
+}

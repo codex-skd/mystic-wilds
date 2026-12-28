@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/carapace"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mystic_wilds:carapace"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

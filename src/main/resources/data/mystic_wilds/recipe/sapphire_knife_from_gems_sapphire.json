@@ -1,0 +1,18 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:gems/sapphire"
+    }
+  },
+  "pattern": [
+    " X",
+    "S "
+  ],
+  "result": {
+    "id": "mystic_wilds:sapphire_knife"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:brown_mushroom_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:brown_mushroom_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

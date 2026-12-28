@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/red_sprout",
+  "spawners": [
+    {
+      "maxCount": 2,
+      "minCount": 1,
+      "type": "mystic_wilds:red_sprout",
+      "weight": 2
+    }
+  ],
+  "type": "neoforge:add_spawns"
+}

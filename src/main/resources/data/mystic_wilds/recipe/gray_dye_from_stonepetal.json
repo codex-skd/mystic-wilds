@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:stonepetal"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:gray_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

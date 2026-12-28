@@ -1,0 +1,24 @@
+{
+  "key": {
+    "A": {
+      "tag": "c:stones"
+    },
+    "B": [
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
+    ]
+  },
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:blackened_stone"
+  },
+  "type": "minecraft:crafting_shaped"
+}

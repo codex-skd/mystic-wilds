@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:blackened_stone"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:blackened_stone_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

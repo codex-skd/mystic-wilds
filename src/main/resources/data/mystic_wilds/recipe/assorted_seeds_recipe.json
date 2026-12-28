@@ -1,0 +1,18 @@
+{
+  "key": {
+    "A": [
+      {
+        "tag": "c:seeds"
+      }
+    ]
+  },
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystic_wilds:assorted_seeds"
+  },
+  "type": "minecraft:crafting_shaped"
+}

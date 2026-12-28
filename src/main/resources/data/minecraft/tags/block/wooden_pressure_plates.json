@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:red_mushroom_pressure_plate",
+    "mystic_wilds:brown_mushroom_pressure_plate",
+    "mystic_wilds:mushroom_stem_pressure_plate",
+    "mystic_wilds:mushroom_inside_pressure_plate",
+    "mystic_wilds:charred_pressure_plate"
+  ]
+}

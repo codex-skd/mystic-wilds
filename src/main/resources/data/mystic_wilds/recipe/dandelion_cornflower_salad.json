@@ -1,0 +1,23 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:bowl"
+    },
+    "C": {
+      "item": "minecraft:cornflower"
+    },
+    "D": {
+      "item": "minecraft:dandelion"
+    }
+  },
+  "pattern": [
+    "CDC",
+    "DCD",
+    "BBB"
+  ],
+  "result": {
+    "count": 3,
+    "id": "mystic_wilds:dandelion_cornflower_salad"
+  },
+  "type": "minecraft:crafting_shaped"
+}

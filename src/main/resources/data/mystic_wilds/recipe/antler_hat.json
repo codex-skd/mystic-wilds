@@ -1,0 +1,22 @@
+{
+  "key": {
+    "A": {
+      "item": "mystic_wilds:antlers"
+    },
+    "S": {
+      "tag": "c:strings"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "AWA",
+    "WWW",
+    "S S"
+  ],
+  "result": {
+    "id": "mystic_wilds:antler_hat"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:ingots/silver"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "mystic_wilds:silver_leggings"
+  },
+  "type": "minecraft:crafting_shaped"
+}

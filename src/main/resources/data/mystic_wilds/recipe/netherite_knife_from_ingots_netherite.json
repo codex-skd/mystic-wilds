@@ -1,0 +1,18 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/netherite"
+    }
+  },
+  "pattern": [
+    " X",
+    "S "
+  ],
+  "result": {
+    "id": "mystic_wilds:netherite_knife"
+  },
+  "type": "minecraft:crafting_shaped"
+}

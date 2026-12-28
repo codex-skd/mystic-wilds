@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:cooked_squid",
+    "mystic_wilds:fish_and_chips",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_salmon"
+  ]
+}

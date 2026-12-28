@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:mud_brick"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:mud_brick_wall"
+  },
+  "type": "minecraft:stonecutting"
+}

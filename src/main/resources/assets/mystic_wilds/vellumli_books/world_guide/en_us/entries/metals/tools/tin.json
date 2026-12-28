@@ -1,0 +1,24 @@
+{
+  "category": "mystic_wilds:metals_tools",
+  "icon": "mystic_wilds:tin_axe",
+  "name": "Tin Tools",
+  "pages": [
+    {
+      "item": "mystic_wilds:tin_ingot",
+      "text": "Tin is a common although soft metal which can be used to make a variety of tools.$(br2)These tools have the same harvest level as iron tools.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:tin_axe",
+      "recipe2": "mystic_wilds:tin_hoe",
+      "title": "Tin Tools",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:tin_shovel",
+      "recipe2": "mystic_wilds:tin_pickaxe",
+      "title": "Tin Tools",
+      "type": "crafting"
+    }
+  ]
+}

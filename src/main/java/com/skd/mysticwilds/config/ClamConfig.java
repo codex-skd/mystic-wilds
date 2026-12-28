@@ -1,0 +1,48 @@
+package com.skd.mysticwilds.config;
+
+import net.minecraft.world.entity.MobCategory;
+import net.neoforged.neoforge.common.ModConfigSpec;
+
+import java.util.List;
+
+public class ClamConfig extends MobConfig {
+  protected ModConfigSpec.IntValue configEnderChance;
+  protected ModConfigSpec.IntValue configMaxAge;
+  protected ModConfigSpec.IntValue configInitialAge;
+
+  private final int defaultEnderChance;
+  private final int defaultMaxAge;
+  private final int defaultInitialAge;
+
+  public ClamConfig(String name, int chance, int min, int max, List<String> biomes, int enderChance, int initialAge, int maxAge) {
+    super(name, chance, min, max, biomes, "overworld");
+    this.defaultEnderChance = enderChance;
+    this.defaultInitialAge = initialAge;
+    this.defaultMaxAge = maxAge;
+  }
+
+  @Override
+  public MobCategory getClassification() {
+    return MobCategory.WATER_CREATURE;
+  }
+
+  public int getEnderChance() {
+    return configEnderChance.get();
+  }
+
+  public int getInitialAge() {
+    return configInitialAge.get();
+  }
+
+  public int getMaxAge() {
+    return configMaxAge.get();
+  }
+
+  @Override
+  protected void doApply(ModConfigSpec.Builder builder) {
+    super.doApply(builder);
+    configEnderChance = builder.comment("the chance of a clam spawning as an ender clam [0 to disable ender clams]").defineInRange("enderChance", defaultEnderChance, 0, Integer.MAX_VALUE);
+    configInitialAge = builder.comment("the upper value of initial age for a clam").defineInRange("initialAge", defaultInitialAge, 0, Integer.MAX_VALUE);
+    configMaxAge = builder.comment("the max age for a clam").defineInRange("maxAge", defaultMaxAge, 0, Integer.MAX_VALUE);
+  }
+}

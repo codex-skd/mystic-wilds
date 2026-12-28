@@ -1,0 +1,15 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:ingots/tin"
+    }
+  },
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "result": {
+    "id": "mystic_wilds:tin_boots"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:soft_obsidian"
+  },
+  "result": {
+    "count": 2,
+    "id": "mystic_wilds:soft_obsidian_wide_post"
+  },
+  "type": "minecraft:stonecutting"
+}

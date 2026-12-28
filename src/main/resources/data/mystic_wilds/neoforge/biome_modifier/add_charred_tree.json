@@ -1,0 +1,6 @@
+{
+  "biomes": "#mystic_wilds:features/charred_tree",
+  "features": "mystic_wilds:charred_tree",
+  "step": "vegetal_decoration",
+  "type": "neoforge:add_features"
+}

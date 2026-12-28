@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:carapace"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:blue_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,13 @@
+{
+  "category": "mystic_wilds:items",
+  "icon": "mystic_wilds:pelt",
+  "name": "Pelt",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:pelt_to_leather",
+      "text": "The pelt of the $(l:creatures/fennec)fox$() can be easily converted into leather.",
+      "type": "crafting"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:smooth_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:soft_stone"
+  },
+  "type": "minecraft:stonecutting"
+}

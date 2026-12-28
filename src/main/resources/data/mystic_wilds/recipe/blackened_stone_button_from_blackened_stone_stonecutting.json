@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "mystic_wilds:blackened_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystic_wilds:blackened_stone_button"
+  },
+  "type": "minecraft:stonecutting"
+}

@@ -1,0 +1,12 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:ink_bottle"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:black_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

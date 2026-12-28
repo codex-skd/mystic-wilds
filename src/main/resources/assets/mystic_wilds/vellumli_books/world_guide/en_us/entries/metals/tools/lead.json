@@ -1,0 +1,24 @@
+{
+  "category": "mystic_wilds:metals_tools",
+  "icon": "mystic_wilds:lead_axe",
+  "name": "Lead Tools",
+  "pages": [
+    {
+      "item": "mystic_wilds:lead_ingot",
+      "text": "Lead is an uncommon, heavy metal that can be used to make durable tools.$(br2)These tools have the same harvest level as iron tools.",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:lead_axe",
+      "recipe2": "mystic_wilds:lead_hoe",
+      "title": "Lead Tools",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:lead_shovel",
+      "recipe2": "mystic_wilds:lead_pickaxe",
+      "title": "Lead Tools",
+      "type": "crafting"
+    }
+  ]
+}

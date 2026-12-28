@@ -1,0 +1,26 @@
+{
+  "category": "mystic_wilds:creatures",
+  "icon": "minecraft:ink_sac",
+  "name": "Squid",
+  "pages": [
+    {
+      "entity": "minecraft:squid",
+      "name": "Squid",
+      "offset": -0.65,
+      "scale": 0.5,
+      "type": "entity"
+    },
+    {
+      "text": "Breed: not breedable$(br)Taming: not tameable.$(br2)Using a glass bottle on a squid will give you ink!",
+      "type": "text"
+    },
+    {
+      "entity": "minecraft:squid",
+      "name": "Squid",
+      "offset": -0.65,
+      "scale": 0.5,
+      "text": "Squid tentacles are also delicious when cooked!",
+      "type": "entity"
+    }
+  ]
+}

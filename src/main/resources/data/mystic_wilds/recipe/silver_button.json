@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:silver_block"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:silver_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

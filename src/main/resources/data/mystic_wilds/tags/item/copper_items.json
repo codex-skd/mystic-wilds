@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:copper_axe",
+    "mystic_wilds:copper_hoe",
+    "mystic_wilds:copper_knife",
+    "mystic_wilds:copper_pickaxe",
+    "mystic_wilds:copper_shovel",
+    "mystic_wilds:copper_sword",
+    "mystic_wilds:copper_helmet",
+    "mystic_wilds:copper_chestplate",
+    "mystic_wilds:copper_leggings",
+    "mystic_wilds:copper_boots"
+  ]
+}

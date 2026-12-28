@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:red_mushroom_button",
+    "mystic_wilds:brown_mushroom_button",
+    "mystic_wilds:mushroom_stem_button",
+    "mystic_wilds:mushroom_inside_button",
+    "mystic_wilds:charred_button"
+  ]
+}

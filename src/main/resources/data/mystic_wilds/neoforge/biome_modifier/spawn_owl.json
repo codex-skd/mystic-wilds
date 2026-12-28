@@ -1,0 +1,12 @@
+{
+  "biomes": "#mystic_wilds:spawns/owl",
+  "spawners": [
+    {
+      "maxCount": 3,
+      "minCount": 1,
+      "type": "mystic_wilds:owl",
+      "weight": 9
+    }
+  ],
+  "type": "neoforge:add_spawns"
+}

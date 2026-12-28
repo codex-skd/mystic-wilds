@@ -1,0 +1,10 @@
+{
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:entities/squid"
+    }
+  ],
+  "table": "mystic_wilds:entities/squid_inject",
+  "type": "mystic_wilds:add_loot_table"
+}

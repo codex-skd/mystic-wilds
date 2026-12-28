@@ -1,0 +1,6 @@
+{
+  "biomes": "#mystic_wilds:features/stonepetal",
+  "features": "mystic_wilds:stonepetal_patch",
+  "step": "vegetal_decoration",
+  "type": "neoforge:add_features"
+}

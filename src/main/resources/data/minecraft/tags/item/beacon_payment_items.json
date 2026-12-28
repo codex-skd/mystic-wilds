@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:lustrous_pearl",
+    "mystic_wilds:tin_ingot",
+    "mystic_wilds:lead_ingot",
+    "mystic_wilds:silver_ingot",
+    "mystic_wilds:orichalcum_ingot",
+    "mystic_wilds:sapphire"
+  ]
+}

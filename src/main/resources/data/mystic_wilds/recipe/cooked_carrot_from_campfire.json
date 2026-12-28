@@ -1,0 +1,11 @@
+{
+  "cookingtime": 600,
+  "experience": 0.15,
+  "ingredient": {
+    "tag": "c:crops/carrot"
+  },
+  "result": {
+    "id": "mystic_wilds:cooked_carrot"
+  },
+  "type": "minecraft:campfire_cooking"
+}

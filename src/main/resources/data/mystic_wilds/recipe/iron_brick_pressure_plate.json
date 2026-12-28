@@ -1,0 +1,14 @@
+{
+  "key": {
+    "X": {
+      "item": "mystic_wilds:iron_brick"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "mystic_wilds:iron_brick_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

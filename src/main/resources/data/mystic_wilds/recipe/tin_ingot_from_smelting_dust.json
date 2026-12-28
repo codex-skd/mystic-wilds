@@ -1,0 +1,11 @@
+{
+  "cookingtime": 200,
+  "experience": 0.125,
+  "ingredient": {
+    "tag": "c:dusts/tin"
+  },
+  "result": {
+    "id": "mystic_wilds:tin_ingot"
+  },
+  "type": "minecraft:smelting"
+}

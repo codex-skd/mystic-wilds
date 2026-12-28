@@ -1,0 +1,22 @@
+{
+  "category": "mystic_wilds:metals_armor",
+  "icon": "mystic_wilds:orichalcum_helmet",
+  "name": "Orichalcum Armor",
+  "pages": [
+    {
+      "item": "mystic_wilds:orichalcum_helmet",
+      "text": "Almost liquid in nature, the solidified form of this metal grants $(l:metals/modifiers/speedy)Speedy$().",
+      "type": "spotlight"
+    },
+    {
+      "recipe": "mystic_wilds:orichalcum_helmet",
+      "recipe2": "mystic_wilds:orichalcum_chestplate",
+      "type": "crafting"
+    },
+    {
+      "recipe": "mystic_wilds:orichalcum_leggings",
+      "recipe2": "mystic_wilds:orichalcum_boots",
+      "type": "crafting"
+    }
+  ]
+}

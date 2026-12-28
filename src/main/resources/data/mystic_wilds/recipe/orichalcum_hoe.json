@@ -1,0 +1,19 @@
+{
+  "key": {
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "X": {
+      "tag": "c:ingots/orichalcum"
+    }
+  },
+  "pattern": [
+    "XX ",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "mystic_wilds:orichalcum_hoe"
+  },
+  "type": "minecraft:crafting_shaped"
+}

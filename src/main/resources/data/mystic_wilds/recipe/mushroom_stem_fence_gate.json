@@ -1,0 +1,18 @@
+{
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "W": {
+      "item": "minecraft:mushroom_stem"
+    }
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "mystic_wilds:mushroom_stem_fence_gate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

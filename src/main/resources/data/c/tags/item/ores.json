@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ores/sapphire",
+    "#c:ores/lead",
+    "#c:ores/silver",
+    "#c:ores/tin",
+    "#c:ores/quartz"
+  ]
+}

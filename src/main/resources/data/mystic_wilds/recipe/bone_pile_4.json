@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:bone_pile_3"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:bone_pile_4"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

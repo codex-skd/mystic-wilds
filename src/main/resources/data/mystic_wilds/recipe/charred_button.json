@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {
+      "item": "mystic_wilds:charred_planks"
+    }
+  ],
+  "result": {
+    "id": "mystic_wilds:charred_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

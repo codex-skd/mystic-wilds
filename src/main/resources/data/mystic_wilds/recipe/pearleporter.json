@@ -1,0 +1,22 @@
+{
+  "key": {
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "P": {
+      "tag": "c:gems/pearl"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "pattern": [
+    " GP",
+    " SG",
+    "S  "
+  ],
+  "result": {
+    "id": "mystic_wilds:pearleporter"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,9 @@
+{
+  "config": {
+    "feature": "mystic_wilds:wild_aubergine",
+    "tries": 20,
+    "xz_spread": 4,
+    "y_spread": 2
+  },
+  "type": "minecraft:random_patch"
+}

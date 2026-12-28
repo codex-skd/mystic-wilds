@@ -1,0 +1,20 @@
+{
+  "category": "mystic_wilds:world",
+  "icon": "mystic_wilds:charred_log",
+  "name": "Charred Tree",
+  "pages": [
+    {
+      "text": "It is known that most wood tends to burn away to nothing, especially when struck by lighting, but certain types of hardy trees survive almost entirely intact, apart from their leaves.$(br2)You may find the remains of these charred trees throughout the world.",
+      "title": "Charred Tree",
+      "type": "text"
+    },
+    {
+      "images": [
+        "mystic_wilds:textures/tree.png"
+      ],
+      "text": "$(l:decorations/charred_wood)Charred wood blocks$() can be used for decoration.",
+      "title": "A charred tree",
+      "type": "image"
+    }
+  ]
+}

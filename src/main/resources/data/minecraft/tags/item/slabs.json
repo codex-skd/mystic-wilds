@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "mystic_wilds:thatch_slab",
+    "mystic_wilds:red_mushroom_slab",
+    "mystic_wilds:brown_mushroom_slab",
+    "mystic_wilds:mushroom_stem_slab",
+    "mystic_wilds:mushroom_inside_slab",
+    "mystic_wilds:mud_block_slab",
+    "mystic_wilds:mud_brick_slab",
+    "mystic_wilds:terracotta_brick_slab",
+    "mystic_wilds:iron_brick_slab",
+    "mystic_wilds:soft_stone_slab",
+    "mystic_wilds:blackened_stone_slab",
+    "mystic_wilds:soft_obsidian_slab",
+    "mystic_wilds:sapphire_slab",
+    "mystic_wilds:lead_slab",
+    "mystic_wilds:orichalcum_slab",
+    "mystic_wilds:silver_slab",
+    "mystic_wilds:tin_slab",
+    "mystic_wilds:pearl_slab",
+    "mystic_wilds:carapace_slab"
+  ]
+}

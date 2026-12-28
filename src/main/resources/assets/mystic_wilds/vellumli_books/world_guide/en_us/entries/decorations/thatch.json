@@ -1,0 +1,40 @@
+{
+  "category": "mystic_wilds:decorations",
+  "icon": "mystic_wilds:thatch",
+  "name": "Thatch",
+  "pages": [
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:thatch",
+      "text": "Thatch can be crafted by combining wheat with hay, and a little goes a long way! In addition to being a square block, it also has sheafs splaying outwards. These are not present on other variants.",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:thatch_stairs",
+      "recipe2": "mystic_wilds:thatch_slab",
+      "title": "Stairs & Slabs",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:thatch_fence",
+      "recipe2": "mystic_wilds:thatch_fence_gate",
+      "title": "Fences & Gates",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:thatch_wide_post",
+      "recipe2": "mystic_wilds:thatch_small_post",
+      "title": "Posts",
+      "type": "crafting"
+    },
+    {
+      "link_recipe": true,
+      "recipe": "mystic_wilds:thatch_wall",
+      "title": "Walls",
+      "type": "crafting"
+    }
+  ]
+}

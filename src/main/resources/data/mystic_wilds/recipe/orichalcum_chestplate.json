@@ -1,0 +1,16 @@
+{
+  "key": {
+    "X": {
+      "tag": "c:ingots/orichalcum"
+    }
+  },
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "id": "mystic_wilds:orichalcum_chestplate"
+  },
+  "type": "minecraft:crafting_shaped"
+}
